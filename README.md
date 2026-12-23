@@ -2,7 +2,7 @@
 
 日本のゲーム実況者（YouTube）の配信状況と配信タイトルを一覧・検索できる静的ページです。
 
-- 公開ページ: https://katsuyosi0315.github.io/yt-game-live/
+- 公開ページ: https://zikkyo.net/ （予備: https://yt-game-live.pages.dev/ ・ https://katsuyosi0315.github.io/yt-game-live/）
 - 対象チャンネル: `channels.json`（**仮のリスト**。58 チャンネル。各 ID は RSS が HTTP 200 を返し author 名が一致することを確認済み）
 
 ## 構成
