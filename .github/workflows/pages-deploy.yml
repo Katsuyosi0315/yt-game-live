@@ -1,0 +1,28 @@
+name: Cloudflare Pages デプロイ（共通処理）
+
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: 公開ファイルだけを _site/ に集める
+        run: bash scripts/stage-site.sh
+      - name: Cloudflare Pages へ Direct Upload
+        timeout-minutes: 4
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          WRANGLER_SEND_METRICS: 'false'
+        run: npx -y wrangler@4 pages deploy _site --project-name yt-game-live --branch main --commit-dirty=true

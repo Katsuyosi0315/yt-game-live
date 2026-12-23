@@ -1,0 +1,21 @@
+name: Cloudflare Pages へデプロイ
+
+# main への push（人による変更）でデプロイする。
+# データ更新 bot の push は GITHUB_TOKEN によるものなのでこのワークフローは起動しない。
+# そちらは update.yml の最後で同じデプロイ処理を呼ぶ。
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cloudflare-pages-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    uses: ./.github/workflows/pages-deploy.yml
+    secrets: inherit

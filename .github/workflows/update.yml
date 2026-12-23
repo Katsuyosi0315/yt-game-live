@@ -86,3 +86,11 @@ jobs:
             sleep 5
           done
           exit 1
+
+  # データ更新後に Cloudflare Pages へデプロイ（GITHUB_TOKEN の push では他のワークフローが起動しないため、ここで行う）
+  # 変更がなくコミットを省略した場合も、前回のデプロイ失敗からの回復のため毎回デプロイする
+  deploy:
+    needs: update
+    if: ${{ !cancelled() && needs.update.result == 'success' }}
+    uses: ./.github/workflows/pages-deploy.yml
+    secrets: inherit
