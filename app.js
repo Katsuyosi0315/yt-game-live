@@ -178,6 +178,21 @@
   const CART_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.6 12.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.2L21 7H6"/></svg>';
 
   // 配信カードと同じ構造: 16:9 サムネイル（生成ビジュアル）＋タイトル＋チャンネル名の位置に「Amazon ・ カテゴリ」＋補足行に CTA
+  // Amazon の商品画像 URL を ASIN から組み立てる（ホットリンク。画像は取得・保存・加工しない）
+  // ads.json の各項目に任意の "image" を書くと、その URL を優先して使う
+  const AD_IMAGE_SIZE = 'LZZZZZZZ';
+  function adImageUrl(ad) {
+    if (ad.image) return String(ad.image);
+    if (!ad.asin) return '';
+    return `https://m.media-amazon.com/images/P/${encodeURIComponent(ad.asin)}.09.${AD_IMAGE_SIZE}.jpg`;
+  }
+  // 画像が取れない（エラー、または Amazon が返す 1x1 の GIF）ときは画像を外し、下に描いてある CSS グラデーションのサムネイルを見せる
+  window.__adImgOk = function (img) {
+    if (img.naturalWidth < 50 || img.naturalHeight < 50) { img.remove(); return; }
+    img.classList.add('ok');
+  };
+  window.__adImgFail = function (img) { img.remove(); };
+
   function adCard(ad, pos) {
     const tone = hashStr(ad.id || ad.title || '') % 6;
     const cat = ad.category || 'ゲーム用品';
@@ -185,6 +200,7 @@
       <div class="thumb adthumb t${tone}">
         <span class="prbadge">PR<span class="prsub">広告</span></span>
         <div class="adart" aria-hidden="true"><div class="adicon">${esc(ad.icon || '🛒')}</div><div class="adcat">${esc(cat)}</div><div class="adshort">${esc(shortName(ad))}</div></div>
+        ${adImageUrl(ad) ? `<img class="adimg" src="${esc(adImageUrl(ad))}" alt="${esc(ad.title)}" loading="lazy" referrerpolicy="no-referrer" onload="__adImgOk(this)" onerror="__adImgFail(this)">` : ''}
       </div>
       <div class="body">
         <div class="title">${esc(ad.title)}</div>
