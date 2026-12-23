@@ -1,0 +1,77 @@
+name: 配信状況の更新
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - channels.json
+      - games.json
+      - scripts/**
+      - .github/workflows/update.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-live
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: データ取得（API キーがなければ RSS のみモード）
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python3 scripts/fetch.py
+      - name: 変更があればコミット
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # 更新時刻だけの差分では毎回コミットしないよう、items などの内容で比較
+          if git diff --quiet -- data/live.json; then echo "変更なし"; exit 0; fi
+          python3 - <<'PY'
+          import json, subprocess
+          def strip(d):
+              d = dict(d)
+              for k in ('updatedAt', 'updatedAtJst', 'quotaUsedThisRun', 'apiCalls', 'uploadsCheckedAt'):
+                  d.pop(k, None)
+              return d
+          new = strip(json.load(open('data/live.json')))
+          try:
+              old = strip(json.loads(subprocess.check_output(['git', 'show', 'HEAD:data/live.json'])))
+          except Exception:
+              old = None
+          changed = new != old
+          if not changed and old is not None:
+              # 内容が同じでも、最終更新時刻が 60 分以上前なら時刻を更新するためにコミットする
+              from datetime import datetime, timezone
+              try:
+                  prev_t = datetime.fromisoformat(json.loads(subprocess.check_output(['git', 'show', 'HEAD:data/live.json']))['updatedAt'].replace('Z', '+00:00'))
+                  changed = (datetime.now(timezone.utc) - prev_t).total_seconds() >= 3600
+              except Exception:
+                  changed = True
+          open('/tmp/changed', 'w').write('1' if changed else '0')
+          PY
+          if [ "$(cat /tmp/changed)" = "0" ]; then
+            echo "内容に変化なし（時刻のみ更新）: コミットを省略"
+            git checkout -- data/live.json
+            exit 0
+          fi
+          git add data/live.json
+          git commit -m "配信データを更新"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1

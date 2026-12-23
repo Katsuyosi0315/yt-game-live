@@ -1,0 +1,644 @@
+{
+ "provisional": true,
+ "note": "仮のリスト（試作）。各チャンネルIDは 2026-12-23 に RSS が HTTP 200 を返し、author 名が一致することを確認済み。規模（size）は登録者数のおおよその目安で、large=大手 / mid=中堅 / small=小規模。",
+ "channels": [
+  {
+   "id": "UCMJiPpN_09F0aWpQrgbc_qg",
+   "name": "キヨ。",
+   "size": "large",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "キヨ。",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCPVr7clenPjpD7WNsSI3UBQ",
+   "name": "レトルト",
+   "size": "large",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "レトルト",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCZMRuagdTBKmmrFtSMN48Xw",
+   "name": "牛沢",
+   "size": "large",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "牛沢",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UC2GuoutVyegg6PUK88lLpjw",
+   "name": "兄者弟者",
+   "size": "large",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "兄者弟者",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCWcEgYIOqq1BVr4Qm1sPuVg",
+   "name": "あまり驚かないガッチマンはホラーゲームばかりやっている",
+   "size": "large",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "あまり驚かないガッチマンはホラーゲームばかりやっている",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCg94A9An85nXCFSguNx3gYA",
+   "name": "フジ工房",
+   "size": "large",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "フジ工房",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCzXjPL7zo0bxhOYDxLJ9YEg",
+   "name": "ポッキー",
+   "size": "large",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "ポッキー",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCX1xppLvuj03ubLio8jslyA",
+   "name": "HikakinGames",
+   "size": "large",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "HikakinGames",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCrxsbWp33yuZmQvHfYyP4eg",
+   "name": "SeikinGames",
+   "size": "large",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "SeikinGames",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCPJCP_fon2mOMfibbBPUOYw",
+   "name": "SAWAYAN GAMES / サワヤン ゲームズ",
+   "size": "large",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "SAWAYAN GAMES / サワヤン ゲームズ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCj4PjeVMnNTHIR5EeoNKPAw",
+   "name": "ドズル社",
+   "size": "large",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "ドズル社",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UClNdVSK1uy2xFHTaXZYXopw",
+   "name": "らっだぁ",
+   "size": "large",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "らっだぁ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UC1DCedRgGHBdm81E1llLhOQ",
+   "name": "Pekora Ch. 兎田ぺこら",
+   "size": "large",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "Pekora Ch. 兎田ぺこら",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UC-hM6YJuNYVAmUWxeIr9FeA",
+   "name": "Miko Ch. さくらみこ",
+   "size": "large",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "Miko Ch. さくらみこ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+   "name": "フブキCh。白上フブキ",
+   "size": "large",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "フブキCh。白上フブキ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCSFCh5NL4qXrAy9u-u2lX3g",
+   "name": "Kuzuha Channel",
+   "size": "large",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "Kuzuha Channel",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCspv01oxUFf_MTSipURRhkA",
+   "name": "Kanae Channel",
+   "size": "large",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "Kanae Channel",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCjg5-lUiUzdmzzBRY9Xqrhw",
+   "name": "SHAKAch",
+   "size": "large",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "SHAKAch",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCRRKdB87Oj-FkqS4L9QQRiQ",
+   "name": "だるまいずごっど",
+   "size": "large",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "だるまいずごっど",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCENoC6MLc4pL-vehJyzSWmg",
+   "name": "もこうの実況",
+   "size": "large",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "もこうの実況",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UC0C6oq3TlGiSlDCei57hY6A",
+   "name": "幕末志士チャンネル",
+   "size": "mid",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "幕末志士チャンネル",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCzciBmqDXPE47nOPRrjmo9A",
+   "name": "M.S.S Project ゲーム",
+   "size": "mid",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "M.S.S Project ゲーム",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCsoW5-5KCPFAZwfGU-POUvA",
+   "name": "まじめにヤバシティ",
+   "size": "mid",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "まじめにヤバシティ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCJk7u2v3Ib7M0e-k8TWPx5Q",
+   "name": "おおはらMEN / ドズル社",
+   "size": "mid",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "おおはらMEN / ドズル社",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UC5l8bnxxl26Q5PDG_jawcuw",
+   "name": "おんりー / ドズル社",
+   "size": "mid",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "おんりー / ドズル社",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCv_jreWfYg70AcUQHrdJwNQ",
+   "name": "フルコンチャンネル",
+   "size": "mid",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "フルコンチャンネル",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCO-n0T-9rJ4f6smFPK3vFiQ",
+   "name": "shu3",
+   "size": "mid",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "shu3",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCIZzHNbzlIskx3TxGznRyYg",
+   "name": "主役は我々だ!",
+   "size": "mid",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "主役は我々だ!",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCXUSu88rDnrMVWoMTakt_7g",
+   "name": "ぐちつぼ",
+   "size": "mid",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "ぐちつぼ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCEnkd5D-53MDGpgpiQRbUqw",
+   "name": "よしなま",
+   "size": "mid",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "よしなま",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCvaTdHTWBGv3MKj3KVqJVCw",
+   "name": "Okayu Ch. 猫又おかゆ",
+   "size": "large",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "Okayu Ch. 猫又おかゆ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UChAnqc_AY5_I3Px5dig3X1Q",
+   "name": "Korone Ch. 戌神ころね",
+   "size": "large",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "Korone Ch. 戌神ころね",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCgmFrRcyH7d1zR9sIVQhFow",
+   "name": "ローレン・イロアス / Lauren Iroas【にじさんじ】",
+   "size": "large",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "ローレン・イロアス / Lauren Iroas【にじさんじ】",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UC6wvdADTJ88OfIbJYIpAaDA",
+   "name": "不破 湊 / Fuwa Minato【にじさんじ】",
+   "size": "large",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "不破 湊 / Fuwa Minato【にじさんじ】",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCv1fFr156jc65EMiLbaLImw",
+   "name": "剣持刀也",
+   "size": "large",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "剣持刀也",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCoztvTULBYd3WmStqYeoHcA",
+   "name": "笹木咲 / Sasaki Saku",
+   "size": "large",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "笹木咲 / Sasaki Saku",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCgIfLpQvelloDi8I0Ycbwpg",
+   "name": "壱百満天原サロメ / Hyakumantenbara Salome",
+   "size": "large",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "壱百満天原サロメ / Hyakumantenbara Salome",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCIYaPLvP0y2LbSYk7QbRSmQ",
+   "name": "ボドカ / Riddle - ゲーム実況",
+   "size": "mid",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "ボドカ / Riddle - ゲーム実況",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCLLuaTElO1eRGOo2qc_Rdsw",
+   "name": "ありさか/Arisakaaa",
+   "size": "mid",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "ありさか/Arisakaaa",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCcGSTI830YkwaocFV31Q7MA",
+   "name": "スタンミ",
+   "size": "mid",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "スタンミ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UChLfthKoUV502J7gU9STArg",
+   "name": "渋谷ハル",
+   "size": "mid",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "渋谷ハル",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCyLGcqYs7RsBb3L0SJfzGYA",
+   "name": "花芽すみれ / Kaga Sumire",
+   "size": "mid",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "花芽すみれ / Kaga Sumire",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCvUc0m317LWTTPZoBQV479A",
+   "name": "橘ひなの / Hinano Tachibana",
+   "size": "large",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "橘ひなの / Hinano Tachibana",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCzUNASdzI4PV5SlqtYwAkKQ",
+   "name": "Met Channel / 小森めと",
+   "size": "mid",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "Met Channel / 小森めと ",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCSdiXqnTXy6hukTURUIZbIg",
+   "name": "オダケン（ホラーゲーム絶叫者）",
+   "size": "large",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "オダケン（ホラーゲーム絶叫者）",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCmE8sLhT9d2XScGkwojX30Q",
+   "name": "スナザメ実況",
+   "size": "mid",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "スナザメ実況",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UC7VPOWJCu7QmfpI-jFNTMEA",
+   "name": "柊みゅうのゲーム実況",
+   "size": "mid",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "柊みゅうのゲーム実況",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCfyTolEwTDalxBQGQiMEL6A",
+   "name": "テラゾーゲームス",
+   "size": "small",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "テラゾーゲームス",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCry-_yz-E-uiDT7Nw6_iDEg",
+   "name": "標準野郎",
+   "size": "small",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "標準野郎",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCZ9baV335FyJiNa4IExtoQw",
+   "name": "ほとんどホラーゲーム実況ですが何か?",
+   "size": "small",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "ほとんどホラーゲーム実況ですが何か?",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCLezUXWjiJNxKqmAj6y-6FQ",
+   "name": "asdfgame",
+   "size": "mid",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "asdfgame",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCJxyFMuK-BKgwqGVNM9fR4w",
+   "name": "抹茶のゲーム実況チャンネル",
+   "size": "small",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "抹茶のゲーム実況チャンネル",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCQhE9MWLYniFGDBkn6oI_Gg",
+   "name": "しろこりGames / インディーゲーム専門VTuber",
+   "size": "small",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "しろこりGames / インディーゲーム専門VTuber",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UChNaxK2B0Lq07lnOw8yMZ2w",
+   "name": "ばっけんのレトロゲームチャンネル",
+   "size": "mid",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "ばっけんのレトロゲームチャンネル",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCq0cj8G-DMfQlSD-4Lt8rrQ",
+   "name": "さぁちむ【個人勢】",
+   "size": "small",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "さぁちむ【個人勢】",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCVPmZKcR_SBBo3rY_cWjjCw",
+   "name": "空見みあ sorami mia | ゲーム実況",
+   "size": "small",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "空見みあ sorami mia | ゲーム実況",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCSWJVu6keJbb1DJAXFWN86g",
+   "name": "紗々羅Vtuber / sasarachannel",
+   "size": "small",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "紗々羅Vtuber / sasarachannel",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": "UCqY457gjicuSi8ysWbEwRbA",
+   "name": "Rim_Vtuber",
+   "size": "small",
+   "verified": {
+    "method": "RSS https://www.youtube.com/feeds/videos.xml?channel_id=...",
+    "httpStatus": 200,
+    "rssAuthor": "Rim_Vtuber",
+    "date": "2026-12-23"
+   }
+  }
+ ]
+}
