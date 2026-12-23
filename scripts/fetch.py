@@ -173,8 +173,18 @@ def main():
         except Exception:
             prev = {}
 
-    with ThreadPoolExecutor(max_workers=6) as ex:
+    with ThreadPoolExecutor(max_workers=3) as ex:
         rss_results = list(ex.map(fetch_rss, channels))
+    # 失敗したものは少し待ってから順番に再取得（GitHub Actions では 503 が比較的多い）
+    by_id = {c['id']: c for c in channels}
+    for attempt in range(2):
+        failed_idx = [i for i, r in enumerate(rss_results) if r[1] != 200 and r[1] != 404]
+        if not failed_idx:
+            break
+        time.sleep(10 + attempt * 10)
+        for i in failed_idx:
+            rss_results[i] = fetch_rss(by_id[rss_results[i][0]])
+            time.sleep(1)
 
     rss_ok = 0
     rss_fail = []
