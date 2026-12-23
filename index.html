@@ -53,6 +53,17 @@ select{padding:9px 10px;border-radius:10px;border:1px solid var(--line);backgrou
 .games span{font-size:11px;padding:1px 7px;border-radius:999px;background:var(--card2);border:1px solid var(--line);color:#cfd5e6;cursor:pointer}
 .empty{padding:30px 10px;text-align:center;color:var(--sub)}
 .group{margin:14px 0 6px;font-size:15px;border-left:4px solid var(--blue);padding-left:8px}
+.card.ad{border:1px dashed #c8922a;background:linear-gradient(160deg,#2a2316,#1d1a14);text-decoration:none;position:relative}
+.card.ad:hover{border-color:#f5b942}
+.adtop{display:flex;align-items:center;gap:6px;padding:8px 10px 0}
+.pr{background:#f5b942;color:#221a06;font-weight:800;font-size:11px;padding:1px 7px;border-radius:4px}
+.adlabel{font-size:11px;color:#f5d38a}
+.adcat{margin-left:auto;font-size:11px;color:#c9b58a}
+.adbody{display:flex;gap:12px;align-items:center;padding:12px}
+.adicon{font-size:44px;line-height:1;flex:0 0 auto;width:64px;height:64px;display:flex;align-items:center;justify-content:center;background:#332b1a;border-radius:12px}
+.adtitle{font-size:14px;font-weight:600;line-height:1.4}
+.adcta{margin-top:6px;font-size:12px;color:#f5b942}
+footer a{color:#bcd6ff}
 footer{max-width:1200px;margin:24px auto 0;padding:0 14px;color:var(--sub);font-size:12px;line-height:1.6}
 .size{font-size:10px;border:1px solid var(--line);border-radius:4px;padding:0 4px;margin-left:4px}
 </style>
@@ -85,7 +96,11 @@ footer{max-width:1200px;margin:24px auto 0;padding:0 14px;color:var(--sub);font-
   <div>対象チャンネルは仮のリストです。配信状況は GitHub Actions が定期的に取得したデータを表示します（最大で十数分程度遅れることがあります）。</div>
   <div>ゲーム名はタイトル・タグ・説明文からの推定です。YouTube の動画ページに表示される「ゲーム」情報は API では取得できません。</div>
   <div>サムネイル・動画は YouTube へのリンクです。データ提供: YouTube</div>
+  <div>「PR」「広告」と表示されたカードは Amazon アソシエイトのリンクを含む広告です。</div>
+  <div>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</div>
+  <div><a href="privacy.html">プライバシーポリシー・外部送信について</a></div>
 </footer>
+<script src="config.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
