@@ -53,16 +53,22 @@ select{padding:9px 10px;border-radius:10px;border:1px solid var(--line);backgrou
 .games span{font-size:11px;padding:1px 7px;border-radius:999px;background:var(--card2);border:1px solid var(--line);color:#cfd5e6;cursor:pointer}
 .empty{padding:30px 10px;text-align:center;color:var(--sub)}
 .group{margin:14px 0 6px;font-size:15px;border-left:4px solid var(--blue);padding-left:8px}
-.card.ad{border:1px dashed #c8922a;background:linear-gradient(160deg,#2a2316,#1d1a14);text-decoration:none;position:relative}
-.card.ad:hover{border-color:#f5b942}
-.adtop{display:flex;align-items:center;gap:6px;padding:8px 10px 0}
-.pr{background:#f5b942;color:#221a06;font-weight:800;font-size:11px;padding:1px 7px;border-radius:4px}
-.adlabel{font-size:11px;color:#f5d38a}
-.adcat{margin-left:auto;font-size:11px;color:#c9b58a}
-.adbody{display:flex;gap:12px;align-items:center;padding:12px}
-.adicon{font-size:44px;line-height:1;flex:0 0 auto;width:64px;height:64px;display:flex;align-items:center;justify-content:center;background:#332b1a;border-radius:12px}
-.adtitle{font-size:14px;font-weight:600;line-height:1.4}
-.adcta{margin-top:6px;font-size:12px;color:#f5b942}
+/* 広告カード: 配信カードと同じ構造・サイズにして一覧になじませる。見分けは PR バッジと「広告」表示で付ける */
+.card.ad{position:relative}
+.adthumb{display:flex;align-items:center;justify-content:center;overflow:hidden;background:linear-gradient(135deg,var(--g1,#2b3a67),var(--g2,#4f3d8a))}
+.adthumb::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 22%,rgba(255,255,255,.22),transparent 42%),radial-gradient(circle at 12% 92%,rgba(0,0,0,.28),transparent 55%),repeating-linear-gradient(135deg,rgba(255,255,255,.05) 0 2px,transparent 2px 18px)}
+.adthumb.t0{--g1:#1f3b6e;--g2:#5b3f9e}.adthumb.t1{--g1:#155e63;--g2:#2d4f9e}.adthumb.t2{--g1:#5a2a6e;--g2:#2b4a8f}
+.adthumb.t3{--g1:#1d5a3c;--g2:#1f4f7a}.adthumb.t4{--g1:#3a2f7a;--g2:#1d6a7a}.adthumb.t5{--g1:#6a2f5a;--g2:#33407f}
+.adart{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 14px;text-align:center;max-width:100%}
+.adicon{font-size:52px;line-height:1;filter:drop-shadow(0 4px 8px rgba(0,0,0,.35))}
+.adcat{font-size:11px;font-weight:700;letter-spacing:.04em;color:#fff;background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:1px 9px}
+.adshort{font-size:15px;font-weight:800;color:#fff;line-height:1.3;text-shadow:0 2px 6px rgba(0,0,0,.45);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.prbadge{position:absolute;left:8px;top:8px;z-index:2;display:flex;align-items:center;gap:5px;padding:2px 8px;border-radius:6px;font-size:12px;font-weight:800;background:#e8ecf5;color:#1b2340;border:1px solid #aeb6cc;letter-spacing:.03em}
+.prbadge .prsub{font-size:11px;font-weight:700;color:#3a4466}
+.adsrc{display:flex;align-items:center;gap:5px;color:var(--sub)}
+.adsrc svg{width:13px;height:13px;flex:0 0 auto;fill:none;stroke:#bcd6ff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.adtag{font-size:10px;border:1px solid #aeb6cc;border-radius:4px;padding:0 4px;color:#cfd5e6;background:var(--card2)}
+.adcta{color:#bcd6ff;font-weight:600}
 footer a{color:#bcd6ff}
 footer{max-width:1200px;margin:24px auto 0;padding:0 14px;color:var(--sub);font-size:12px;line-height:1.6}
 .size{font-size:10px;border:1px solid var(--line);border-radius:4px;padding:0 4px;margin-left:4px}

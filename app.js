@@ -170,11 +170,27 @@
     return seededShuffle(others, seed ^ 0x9e3779b9);
   }
 
+  function shortName(ad) {
+    let t = String(ad.title || '').replace(/【[^】]*】/g, '').replace(/[（(][^）)]*[）)]/g, ' ').trim();
+    t = t.replace(/\s+/g, ' ').trim();
+    return t.length > 26 ? t.slice(0, 25) + '…' : t;
+  }
+  const CART_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.6 12.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.2L21 7H6"/></svg>';
+
+  // 配信カードと同じ構造: 16:9 サムネイル（生成ビジュアル）＋タイトル＋チャンネル名の位置に「Amazon ・ カテゴリ」＋補足行に CTA
   function adCard(ad, pos) {
-    return `<a class="card ad" href="${esc(amazonUrl(ad))}" target="_blank" rel="sponsored noopener" data-ad-id="${esc(ad.id)}" data-ad-pos="${pos}">
-      <div class="adtop"><span class="pr">PR</span><span class="adlabel">広告</span><span class="adcat">${esc(ad.category || '')}</span></div>
-      <div class="adbody"><div class="adicon" aria-hidden="true">${esc(ad.icon || '🛒')}</div>
-        <div class="adtext"><div class="adtitle">${esc(ad.title)}</div><div class="adcta">Amazon.co.jp で見る ›</div></div></div>
+    const tone = hashStr(ad.id || ad.title || '') % 6;
+    const cat = ad.category || 'ゲーム用品';
+    return `<a class="card ad" href="${esc(amazonUrl(ad))}" target="_blank" rel="sponsored noopener" data-ad-id="${esc(ad.id)}" data-ad-pos="${pos}" aria-label="広告: ${esc(ad.title)}">
+      <div class="thumb adthumb t${tone}">
+        <span class="prbadge">PR<span class="prsub">広告</span></span>
+        <div class="adart" aria-hidden="true"><div class="adicon">${esc(ad.icon || '🛒')}</div><div class="adcat">${esc(cat)}</div><div class="adshort">${esc(shortName(ad))}</div></div>
+      </div>
+      <div class="body">
+        <div class="title">${esc(ad.title)}</div>
+        <div class="ch"><span class="adsrc">${CART_SVG}Amazon ・ ${esc(cat)}</span><span class="adtag">広告</span></div>
+        <div class="info2 adcta">Amazonで見る ›</div>
+      </div>
     </a>`;
   }
 
