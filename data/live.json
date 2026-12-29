@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-29T09:17:00Z",
- "updatedAtJst": "2026-12-29 18:17",
+ "updatedAt": "2026-12-29T09:26:05Z",
+ "updatedAtJst": "2026-12-29 18:26",
  "mode": "api",
  "apiKeyPresent": true,
  "channelCount": 58,
@@ -13,7 +13,7 @@
  },
  "uploadsFallbackAt": "2026-12-29T07:51:36Z",
  "uploadsSweepAt": "2026-12-29T08:43:25Z",
- "elapsedSec": 5.2,
+ "elapsedSec": 5.5,
  "items": [
   {
    "videoId": "PMLsp7D_V6M",
@@ -27,17 +27,33 @@
    "startTime": "2026-12-29T09:15:11Z",
    "endTime": null,
    "viewers": null,
-   "views": 1314,
+   "views": 5802,
    "games": [
     "Minecraft"
    ],
    "description": "暴れたくなるかくれんぼ「OUTLIER」でドズル社メンバーが遊んでいくぞ。 保菌者は群衆に紛れながら鬼の監視員の目をかいくぐり、監視員は100人のNPCの中から本物のプレイヤーを探し出そう！ 踊って光って大変身！メンバー達のわちゃわちゃ騙し合いバトルに注目だ。 本日おおはらMEN…"
   },
   {
+   "videoId": "kUHjh11hQag",
+   "channelId": "UCSFCh5NL4qXrAy9u-u2lX3g",
+   "channelName": "Kuzuha Channel",
+   "title": "【VCR STORY】Day12｜閉店間際に90％ループの超覚醒を引き、盛大に期待値欠損する葛葉【葛葉/にじさんじ/切り抜き】",
+   "status": "video",
+   "thumbnail": "https://i.ytimg.com/vi/kUHjh11hQag/mqdefault.jpg",
+   "publishedAt": "2026-12-29T09:09:50Z",
+   "scheduledStart": null,
+   "startTime": null,
+   "endTime": null,
+   "viewers": null,
+   "views": 1928,
+   "games": [],
+   "description": "次回⇒ 前回⇒https://www.youtube.com/watch?v=DcrmQXUN-I8 元配信⇒https://www.youtube.com/watch?v=s193ZYnj7FE&t=21354s ￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣…"
+  },
+  {
    "videoId": "KWaBhDGndAY",
    "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
    "channelName": "Miko Ch. さくらみこ",
-   "title": "【手描き切り抜き鑑賞】手描き切り抜きをいっしょにみて２０２７年振り返るにぇえぇぇえ‼【ホロライブ/さくらみこ】",
+   "title": "【手描き切り抜き鑑賞】手描き切り抜きをいっしょにみて２０２６年振り返るにぇえぇぇえ‼【ホロライブ/さくらみこ】",
    "status": "upcoming",
    "thumbnail": "https://i.ytimg.com/vi/KWaBhDGndAY/mqdefault.jpg?v=6b33788e",
    "publishedAt": "2026-12-29T09:08:27Z",
@@ -47,7 +63,7 @@
    "viewers": null,
    "views": 0,
    "games": [],
-   "description": "🌸さくらみこ 2nd Live “Blooming Parade!!” 視聴チケット発売中❕🎉 🎫 https://blooming-parade.hololivepro.com/ticket/ 公開期間🎬2026.11.29 までha 💿さくらみこ 2nd Album 🏰 『 …"
+   "description": "今年もたくさん切り抜きありがとうございました！💓 💿さくらみこ 2nd Album 🏰 『 Blooming Cinderella 』通常盤＆完全生産限定盤 2026年10月14日(水) 全国流通 ✨発売中❕🎉 💿https://cover.lnk.to/BloomingCind…"
   },
   {
    "videoId": "QRR40z3QDS4",
@@ -55,13 +71,13 @@
    "channelName": "SHAKAch",
    "title": "アーカイブ用#10",
    "status": "live",
-   "thumbnail": "https://i.ytimg.com/vi/QRR40z3QDS4/mqdefault.jpg?v=1",
+   "thumbnail": "https://i.ytimg.com/vi/QRR40z3QDS4/mqdefault.jpg?v=3",
    "publishedAt": "2026-12-29T09:06:07Z",
    "scheduledStart": "2026-12-29T09:05:00Z",
    "startTime": "2026-12-29T09:08:04Z",
    "endTime": null,
-   "viewers": 982,
-   "views": 1899,
+   "viewers": 1178,
+   "views": 3783,
    "games": [
     "PUBG"
    ],
@@ -79,7 +95,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 1675,
+   "views": 2851,
    "games": [],
    "description": "本編は関連動画から！ 【パワプロ栄冠ナイン】弟者チーム、育成開始!!【弟者,メロ,ちん】 #パワプロ #栄冠ナイン #弟者 #2BRO"
   },
@@ -95,7 +111,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 1027,
+   "views": 1983,
    "games": [
     "Apex Legends"
    ],
@@ -113,7 +129,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 6644,
+   "views": 9877,
    "games": [
     "Escape from Tarkov",
     "PUBG"
@@ -132,7 +148,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 1799,
+   "views": 2648,
    "games": [],
    "description": "編集：@kanpasu_00 https://x.com/kanpasu_00"
   },
@@ -147,8 +163,8 @@
    "scheduledStart": "2026-12-29T09:00:00Z",
    "startTime": "2026-12-29T09:00:51Z",
    "endTime": null,
-   "viewers": 576,
-   "views": 1503,
+   "viewers": 706,
+   "views": 2096,
    "games": [
     "Minecraft",
     "ポケットモンスター"
@@ -167,7 +183,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 5520,
+   "views": 6636,
    "games": [],
    "description": "編集：@kanpasu_00 https://x.com/kanpasu_00"
   },
@@ -183,7 +199,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 1770,
+   "views": 1822,
    "games": [
     "Minecraft"
    ],
@@ -201,7 +217,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 5845,
+   "views": 6287,
    "games": [],
    "description": "『Five Nights at Freddy's: Security Breach』RUIN編ゆっくり実況(本編通算パート8)になります。 本編で脱出したはずのグレゴリーが何故かピザプレックスに戻って失踪!? グレゴリーからのヘルプメッセージを受信した友人キャシーは、完全に廃墟と…"
   },
@@ -216,8 +232,8 @@
    "scheduledStart": "2026-12-29T09:00:00Z",
    "startTime": "2026-12-29T08:59:05Z",
    "endTime": null,
-   "viewers": 697,
-   "views": 2101,
+   "viewers": 756,
+   "views": 2769,
    "games": [
     "ポケットモンスター"
    ],
@@ -250,8 +266,8 @@
    "scheduledStart": "2026-12-29T08:00:00Z",
    "startTime": "2026-12-29T08:00:57Z",
    "endTime": null,
-   "viewers": 7671,
-   "views": 34866,
+   "viewers": 7619,
+   "views": 37146,
    "games": [
     "Grand Theft Auto"
    ],
@@ -269,7 +285,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 1918,
+   "views": 2031,
    "games": [],
    "description": "みんな、一年間ありがとう 最優秀賞：https://www.youtube.com/watch?v=FdV-GnFNTcI&t=1s おすすめ1：https://www.youtube.com/watch?v=Mqfa91trUEI&t=76s おすすめ2：https://www…"
   },
@@ -285,7 +301,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 110935,
+   "views": 115926,
    "games": [
     "Minecraft"
    ],
@@ -302,8 +318,8 @@
    "scheduledStart": "2026-12-29T06:00:00Z",
    "startTime": "2026-12-29T06:00:35Z",
    "endTime": null,
-   "viewers": 758,
-   "views": 18500,
+   "viewers": 781,
+   "views": 19751,
    "games": [
     "Grand Theft Auto"
    ],
@@ -320,8 +336,8 @@
    "scheduledStart": "2026-12-29T09:00:00Z",
    "startTime": "2026-12-29T09:03:51Z",
    "endTime": null,
-   "viewers": 1646,
-   "views": 2447,
+   "viewers": 1998,
+   "views": 3418,
    "games": [
     "Minecraft"
    ],
@@ -357,7 +373,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 56945,
+   "views": 59208,
    "games": [],
    "description": "人里離れた道沿いの質屋、カウンターの内側で過ごす夜勤。値段を交渉し、持ち込まれた品を調べ、何を店に残すかを決める。 運河沿いの道で、行方不明者が出続けている。そして彼らの持ち物が、次々とあなたのカウンターに現れる。 steamで配信中↓ https://store.steampo…"
   },
@@ -373,7 +389,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 11119,
+   "views": 11468,
    "games": [
     "Grand Theft Auto"
    ],
@@ -407,7 +423,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 196315,
+   "views": 204828,
    "games": [],
    "description": "◇元配信：＃13-2 パシフィック銀行だ～～～！！！ | #VCRSTORY【にじさんじ/叶】 https://www.youtube.com/live/yajY853Tl-s?si=3aVE25WT44UuLsKt ◇チャンネル 叶 @Kanae https://twitter…"
   },
@@ -423,7 +439,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 48591,
+   "views": 49551,
    "games": [],
    "description": "◇元配信：＃11 クリスマスだってよ今日 | #VCRSTORY【にじさんじ/叶】 https://www.youtube.com/live/g0tiHrdzcIA ◇チャンネル 叶 @Kanae https://twitter.com/Kanae_2434 https://ww…"
   },
@@ -439,7 +455,7 @@
    "startTime": "2026-12-29T00:39:24Z",
    "endTime": "2026-12-29T03:13:06Z",
    "viewers": null,
-   "views": 69730,
+   "views": 69919,
    "games": [],
    "description": "イラスト:@meercat_dayo さんありがとう *⑅┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈⑅* ≪お願い≫ ・配信内容に関係のないコメントはお控えください。 ・話題に出てない配信者さんの名前を出さないでください。 ・他の方のチャンネルで無闇にすみれの名前を出さないでくだ…"
   },
@@ -455,7 +471,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 12555,
+   "views": 12891,
    "games": [],
    "description": "絶対遵守 https://store.steampowered.com/app/4581880/_/ ◇元配信：決まりは絶対に守るべきである。 | 絶対遵守【にじさんじ/叶】 https://www.youtube.com/live/mUE9hCrLXpI ◇チャンネル 叶 @K…"
   },
@@ -471,7 +487,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 103204,
+   "views": 106483,
    "games": [],
    "description": "何故か35階をピンポイントに狙う犯人。 『Apartment 3502 | 3502号室』実況プレイ https://youtu.be/XaUbytK3V9I?si=NMQ-cNgc5zkZUUOT https://youtu.be/ZYO40IjXfkk?si=iFRzIsSy…"
   },
@@ -487,7 +503,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 52976,
+   "views": 54508,
    "games": [],
    "description": "〇元配信：【VCR STORY】ヤイストーリー【GTA】#12 https://www.youtube.com/watch?v=s193ZYnj7FE ※未成年者の視聴者の方々は、下記リンク先の注意事項もご覧ください。 https://www.anycolor.co.jp/not…"
   },
@@ -503,7 +519,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 122599,
+   "views": 125750,
    "games": [],
    "description": "〇元配信：【VCR STORY】ヤイストーリー【GTA】#12 https://www.youtube.com/watch?v=s193ZYnj7FE ※未成年者の視聴者の方々は、下記リンク先の注意事項もご覧ください。 https://www.anycolor.co.jp/not…"
   },
@@ -519,7 +535,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 38829,
+   "views": 39786,
    "games": [],
    "description": "田舎暮らしをしながら奇妙な団体に迫る…。 今回は『KEITA』という日本の田舎町を舞台にしたホラーゲームを実況プレイ！ ゲームリンク https://void-horror-archive.void-archive-jp.workers.dev/unity/ ◆全ての金曜ホラーナ…"
   },
@@ -535,7 +551,7 @@
    "startTime": "2026-12-28T22:48:21Z",
    "endTime": "2026-12-29T00:42:47Z",
    "viewers": null,
-   "views": 68795,
+   "views": 68956,
    "games": [],
    "description": "朝の雑談ですわよ✨ ♡かわいいわたくしをえがいてくださった方 @tokage_ya ⚠わたくしお嬢様を目指している過程におりますわ！ ⚠本当にゲームが下手ですわ。ご了承くださいませ！ 感想💬は #サロメ満点配信ですわ でツイート🐔❤ 💯🦂twitterですわ🦂💯 https://…"
   },
@@ -551,7 +567,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 115935,
+   "views": 118029,
    "games": [],
    "description": "〇元配信：【VCR STORY】ニューメタタウン【GTA】#11 https://www.youtube.com/watch?v=eUvCwF6ltBU ※未成年者の視聴者の方々は、下記リンク先の注意事項もご覧ください。 https://www.anycolor.co.jp/no…"
   },
@@ -583,7 +599,7 @@
    "startTime": "2026-12-28T09:17:29Z",
    "endTime": "2026-12-28T18:05:24Z",
    "viewers": null,
-   "views": 92327,
+   "views": 92438,
    "games": [
     "Minecraft"
    ],
@@ -601,7 +617,7 @@
    "startTime": "2026-12-28T09:27:42Z",
    "endTime": "2026-12-28T18:04:01Z",
    "viewers": null,
-   "views": 1138834,
+   "views": 1139477,
    "games": [],
    "description": "￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣ 配信に関するツイートは「#くずなま」へ 【お願い】 ・ほかのチャンネルでは内輪ネタは控えてください ・人を不快にさせるような発言はご遠慮下さい ・話題が出ていないときに他の配信で名前を出さないでください ￣…"
   },
@@ -617,7 +633,7 @@
    "startTime": "2026-12-28T12:05:28Z",
    "endTime": "2026-12-28T17:17:01Z",
    "viewers": null,
-   "views": 138667,
+   "views": 138882,
    "games": [],
    "description": "今を生きる ▼お借りした素敵なイラスト https://x.com/amu_479/status/2136487674810933593?AN=F_gTnMnz-COaO5mz6EM&s=20 ━━━━━━━━━━━━━━━━━━━━━━━━━━ Twitter｜https://…"
   },
@@ -633,7 +649,7 @@
    "startTime": "2026-12-28T09:40:59Z",
    "endTime": "2026-12-28T18:06:07Z",
    "viewers": null,
-   "views": 407945,
+   "views": 408148,
    "games": [],
    "description": "〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰 📝memo 本企画はvaultroom管轄の元、実施配信しております。 〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰 ୨୧お約束 ・話題に出てない配信者さんの名前を出さないでください。 （橘が話題に出したときはいいよ） ・連投コメントはなるべく控えてください…"
   },
@@ -649,7 +665,7 @@
    "startTime": "2026-12-28T11:35:25Z",
    "endTime": "2026-12-28T18:01:53Z",
    "viewers": null,
-   "views": 503369,
+   "views": 503890,
    "games": [],
    "description": "＿＿＿＿＿＿＿＿＿＿＿＿ ◆ 各種リンク ￣￣￣￣￣￣￣￣￣￣￣￣ 〈 X / 旧Twitter 〉https://twitter.com/Kanae_2434 〈 Twitch 〉https://www.twitch.tv/kanae_2434 〈 TikTok 〉https:…"
   },
@@ -665,7 +681,7 @@
    "startTime": "2026-12-28T09:42:30Z",
    "endTime": "2026-12-28T18:05:37Z",
    "viewers": null,
-   "views": 187107,
+   "views": 187206,
    "games": [
     "PUBG"
    ],
@@ -683,7 +699,7 @@
    "startTime": "2026-12-28T09:31:24Z",
    "endTime": "2026-12-28T18:04:39Z",
    "viewers": null,
-   "views": 484068,
+   "views": 484552,
    "games": [
     "オーバーウォッチ"
    ],
@@ -735,7 +751,7 @@
    "startTime": "2026-12-28T13:08:01Z",
    "endTime": "2026-12-28T16:14:14Z",
    "viewers": null,
-   "views": 25132,
+   "views": 25194,
    "games": [
     "Minecraft",
     "ポケットモンスター"
@@ -753,8 +769,8 @@
    "scheduledStart": "2026-12-29T06:00:00Z",
    "startTime": "2026-12-29T06:00:29Z",
    "endTime": null,
-   "viewers": 16324,
-   "views": 145266,
+   "viewers": 17424,
+   "views": 151012,
    "games": [],
    "description": "Play Game : PAC-MAN WORLD Re-PAC ( steam ) タグ #生神もんざえもん​​​​​​​​​​​ --------------------------------------------- ころねTwitter▶https://twitter.…"
   },
@@ -770,7 +786,7 @@
    "startTime": "2026-12-28T11:00:46Z",
    "endTime": "2026-12-28T15:35:07Z",
    "viewers": null,
-   "views": 1215891,
+   "views": 1217310,
    "games": [],
    "description": "@HoushouMarine @KikiraraVivi @HyakutoKyoko ❥・・ ┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈ ・・❥ 🍙にゃんぐこーん オリジナル楽曲🌽 『けもももももも！』 ‣ 配信：https://cover.lnk.to/mpERIk （↓にゃんぐこー…"
   },
@@ -786,7 +802,7 @@
    "startTime": "2026-12-28T10:02:38Z",
    "endTime": "2026-12-28T15:02:32Z",
    "viewers": null,
-   "views": 30437,
+   "views": 30516,
    "games": [],
    "description": "村でも参加するし作為もする 作為者 １試合目 @高田健志-i1i ２試合目 @HACCHAAN ３試合目 @Fullcon2525 参加者（枠順） １試合目 ​@Fullcon2525 @nanaco775 @meiya_key @Mappy @Shintaro_Jinro @t…"
   },
@@ -802,7 +818,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 115703,
+   "views": 116450,
    "games": [
     "PUBG"
    ],
@@ -820,7 +836,7 @@
    "startTime": "2026-12-28T12:00:10Z",
    "endTime": "2026-12-28T14:07:09Z",
    "viewers": null,
-   "views": 100245,
+   "views": 100439,
    "games": [],
    "description": "【2broRadioの再生リスト】https://www.youtube.com/playlist?list=PL1Z1KdfmKueaURaRvJafA07_SCqbDtxVI ★最新投稿情報はX（旧Twitter）で！《@Otojya》https://twitter.com/…"
   },
@@ -836,7 +852,7 @@
    "startTime": "2026-12-28T11:25:26Z",
    "endTime": "2026-12-28T13:05:07Z",
    "viewers": null,
-   "views": 6005,
+   "views": 6021,
    "games": [],
    "description": "◆ゲームルール・レギュレーション◆ ZOOM人狼11人村 3戦 2狼/1狂/1占い/1霊媒/1騎士/5村人 人狼 ：自襲撃・襲撃なし禁止 占い師：初日作為白通知 騎士 ：連続ガード・自護衛・護衛なし禁止 投票 ：自由投票、同数の場合は決選投票 ※2回連続同数は処刑なし ※全員1票…"
   },
@@ -852,7 +868,7 @@
    "startTime": "2026-12-28T11:00:49Z",
    "endTime": "2026-12-28T12:23:51Z",
    "viewers": null,
-   "views": 170798,
+   "views": 170958,
    "games": [],
    "description": "🪭 AyaFubuMi 1st Live「百花繚乱あやふぶみ」🪭 【開催日程】 2027年2月13日（土）、14日（日） ＠有明アリーナ 特設サイト / Official Website https://hyakka-ryoran-ayafubumi.hololivepro.co…"
   },
@@ -886,7 +902,7 @@
    "startTime": "2026-12-28T10:03:47Z",
    "endTime": "2026-12-28T12:04:32Z",
    "viewers": null,
-   "views": 614785,
+   "views": 615240,
    "games": [],
    "description": "🌸さくらみこ 2nd Live “Blooming Parade!!” 視聴チケット発売中❕🎉 🎫 https://blooming-parade.hololivepro.com/ticket/ 公開期間🎬2026.11.29 までha 💿さくらみこ 2nd Album 🏰 『 …"
   },
@@ -902,7 +918,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 37249,
+   "views": 37348,
    "games": [],
    "description": "0:00 オープニング 【アケアカネオジオ】 0:48 ステークスウィナー 2 1:58 リアルバウト餓狼伝説 2 3:07 ニンジャコマンドー 4:15 サイバーリップ 5:23 ズパパ 6:31 作戦名ラグナロク 7:40 ザ・キングオブファイターズ96 8:49 ミューテイ…"
   },
@@ -918,7 +934,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 206960,
+   "views": 207568,
    "games": [],
    "description": "【Twitter】 ◆スタンミ：https://twitter.com/sutanmiJPN 【Instagram】 ◆スガワラユウヤ：https://www.instagram.com/sutanmi0423/ ＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ 【ライブ…"
   },
@@ -934,7 +950,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 259065,
+   "views": 260136,
    "games": [
     "PUBG"
    ],
@@ -952,7 +968,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 8531,
+   "views": 8568,
    "games": [
     "バイオハザード"
    ],
@@ -970,7 +986,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 280360,
+   "views": 282022,
    "games": [],
    "description": "どうも、よしなまです。 今回はあゆたろうとが学力テストしたぞ！ ↓配信の切り抜きや！ https://www.twitch.tv/videos/2970155688 再生リスト https://www.youtube.com/watch?v=7mwpenRvofM&list=PL…"
   },
@@ -986,7 +1002,7 @@
    "startTime": "2026-12-28T08:18:04Z",
    "endTime": "2026-12-28T10:22:16Z",
    "viewers": null,
-   "views": 156869,
+   "views": 157262,
    "games": [
     "Grand Theft Auto"
    ],
@@ -1004,7 +1020,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 27294,
+   "views": 27409,
    "games": [],
    "description": "◇元配信: ＃13 あと何回大型ができるんでしょうか | #VCRSTORY【にじさんじ/叶】 https://www.youtube.com/live/D3MVX3surrg?si=BYrHsXsLUAdZaWpf ＃13-2 パシフィック銀行だ～～～！！！ | #VCRSTO…"
   },
@@ -1020,7 +1036,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 162061,
+   "views": 162275,
    "games": [
     "Minecraft"
    ],
@@ -1038,7 +1054,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 7074,
+   "views": 7095,
    "games": [
     "ポケットモンスター"
    ],
@@ -1056,7 +1072,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 51699,
+   "views": 51864,
    "games": [],
    "description": "◇元配信：＃11 クリスマスだってよ今日 | #VCRSTORY【にじさんじ/叶】 https://www.youtube.com/live/g0tiHrdzcIA ◇チャンネル 叶 @Kanae https://twitter.com/Kanae_2434 https://ww…"
   },
@@ -1072,7 +1088,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 253945,
+   "views": 255252,
    "games": [],
    "description": "◇元配信：＃11 クリスマスだってよ今日 | #VCRSTORY【にじさんじ/叶】 https://www.youtube.com/live/g0tiHrdzcIA ◇チャンネル 叶 @Kanae https://twitter.com/Kanae_2434 https://ww…"
   },
@@ -1088,7 +1104,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 111412,
+   "views": 111901,
    "games": [],
    "description": "◇元配信：＃3 運命の日。 | #VCRSTORY【にじさんじ/叶】 https://www.youtube.com/live/UFleoyezTL4 ◇チャンネル 叶 @Kanae https://twitter.com/Kanae_2434 https://www.twitc…"
   },
@@ -1120,7 +1136,7 @@
    "startTime": "2026-12-28T09:15:11Z",
    "endTime": "2026-12-28T09:51:15Z",
    "viewers": null,
-   "views": 505308,
+   "views": 507598,
    "games": [
     "Minecraft"
    ],
@@ -1138,7 +1154,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 648031,
+   "views": 652107,
    "games": [],
    "description": "⋈ －－－－－－－－－－－－－－－－－－－－－⋈ ※ホロライブプロダクションから未成年の視聴者の方々へのお願い [カバー 未成年者の方々へ]で検索してお読みいただくか、下記リンクをご確認の上、 お楽しみください。 https://hololivepro.com/request-t…"
   },
@@ -1154,7 +1170,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 90248,
+   "views": 90629,
    "games": [
     "スーパーマリオ"
    ],
@@ -1172,7 +1188,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 417320,
+   "views": 419313,
    "games": [
     "Minecraft"
    ],
@@ -1190,7 +1206,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 49049,
+   "views": 49267,
    "games": [],
    "description": "【パワプロ栄冠ナイン】弟者チーム、育成開始!!【弟者,メロ,ちん】 https://youtube.com/live/-786mhDvw50 の内容をピックアップして編集したものです ★最新投稿情報はX（旧Twitter）で！《@Otojya》https://twitter.co…"
   },
@@ -1206,7 +1222,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 167179,
+   "views": 167550,
    "games": [],
    "description": "お互い頑張ってるショートです。😘逆に。 @HoshikawaSara 🎶 https://www.youtube.com/watch?v=TVUhlgDNeiY"
   },
@@ -1222,7 +1238,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 88916,
+   "views": 89284,
    "games": [],
    "description": "俺たちがやることはいつもと変わらない、ただまっすぐ上に向かうだけ ◆苦行シリーズ再生リスト→https://www.youtube.com/playlist?list=PL9mpnYMqmpVGA35BWU3IbaHY4FUcvPMf- ●ストアページ https://store…"
   },
@@ -1238,7 +1254,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 17376,
+   "views": 17452,
    "games": [],
    "description": "Twitch： https://www.twitch.tv/hyoujun6238 X：https://x.com/FIELD_HIROTAKA タイムスタンプ 0:00 ダイジェスト 2:23 本編 #標準 #quadrillioncarrots"
   },
@@ -1254,7 +1270,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 127379,
+   "views": 127771,
    "games": [],
    "description": "人は育った環境で篤にも行晴にもなり得るという事かもしれない 【ゴーストオブヨウテイ 再生リスト】https://www.youtube.com/playlist?list=PLyqi9vd697GKTSdVSRrOkBrAY7q_81JgW X(旧Twitter)→https:/…"
   },
@@ -1270,7 +1286,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 27811,
+   "views": 27909,
    "games": [],
    "description": "おまけ ・動画１本 だーれだ @torippy_channel @mutuu_gaming @sunazame 気に入ったらチャンネル登録しておくれ → https://www.youtube.com/c/Fullcon2525?sub_confirmation=1 ～お願い～ …"
   },
@@ -1286,7 +1302,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 208912,
+   "views": 209572,
    "games": [
     "PUBG"
    ],
@@ -1304,7 +1320,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 763813,
+   "views": 765524,
    "games": [
     "Minecraft"
    ],
@@ -1322,7 +1338,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 37314,
+   "views": 37393,
    "games": [
     "Minecraft"
    ],
@@ -1340,7 +1356,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 1003685,
+   "views": 1006744,
    "games": [],
    "description": "〇元配信：【VCR STORY】ニューメタタウン【GTA】#11 https://www.youtube.com/watch?v=eUvCwF6ltBU ※未成年者の視聴者の方々は、下記リンク先の注意事項もご覧ください。 https://www.anycolor.co.jp/no…"
   },
@@ -1356,7 +1372,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 43892,
+   "views": 43994,
    "games": [],
    "description": "次回⇒ https://youtu.be/kUHjh11hQag?si=yLnL_Fu_EMJWAzzH 前回⇒ https://youtu.be/LENwraYd1jA?si=9B6VPVvaiWrym4Pn 元配信⇒https://www.youtube.com/watch?…"
   },
@@ -1372,7 +1388,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 95023,
+   "views": 95175,
    "games": [
     "Apex Legends",
     "Grand Theft Auto"
@@ -1391,7 +1407,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 152593,
+   "views": 152924,
    "games": [
     "Escape from Tarkov"
    ],
@@ -1409,7 +1425,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 26005,
+   "views": 26054,
    "games": [
     "Grand Theft Auto"
    ],
@@ -1427,7 +1443,7 @@
    "startTime": "2026-12-27T13:00:39Z",
    "endTime": "2026-12-27T22:44:31Z",
    "viewers": null,
-   "views": 198756,
+   "views": 198726,
    "games": [],
    "description": "うおー！ ⑅ ┈┈┈┈┈┈┈┈┈┈┈┈ ⑅ ⸜ ♡ ⸝ ʟɪɴᴋ ᴍᴇᴍʙᴇʀ ┊︎ https://www.youtube.com/channel/UCoztvTULBYd3WmStqYeoHcA/join ᴛᴡɪᴛᴛᴇʀ ┊︎ https://twitter.com/saku…"
   },
@@ -1459,7 +1475,7 @@
    "startTime": "2026-12-27T09:20:42Z",
    "endTime": "2026-12-27T18:01:44Z",
    "viewers": null,
-   "views": 196577,
+   "views": 196590,
    "games": [
     "PUBG"
    ],
@@ -1477,7 +1493,7 @@
    "startTime": "2026-12-27T17:59:18Z",
    "endTime": "2026-12-27T19:16:03Z",
    "viewers": null,
-   "views": 180654,
+   "views": 180847,
    "games": [],
    "description": "『NowLoadingが終わらない』で散々待ったので、もう気持ちいいところだけください（笑） 【ドパガキファイナルフラッシュ】 https://store.steampowered.com/app/5685030/ ★最新投稿情報はX（旧Twitter）で！《@Otojya》ht…"
   },
@@ -1493,7 +1509,7 @@
    "startTime": "2026-12-27T09:27:55Z",
    "endTime": "2026-12-27T18:05:10Z",
    "viewers": null,
-   "views": 494224,
+   "views": 494324,
    "games": [
     "オーバーウォッチ"
    ],
@@ -1511,7 +1527,7 @@
    "startTime": "2026-12-27T09:37:30Z",
    "endTime": "2026-12-27T18:18:33Z",
    "viewers": null,
-   "views": 1123918,
+   "views": 1124092,
    "games": [],
    "description": "￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣ 配信に関するツイートは「#くずなま」へ 【お願い】 ・ほかのチャンネルでは内輪ネタは控えてください ・人を不快にさせるような発言はご遠慮下さい ・話題が出ていないときに他の配信で名前を出さないでください ￣…"
   },
@@ -1527,7 +1543,7 @@
    "startTime": "2026-12-27T16:11:14Z",
    "endTime": "2026-12-27T18:37:49Z",
    "viewers": null,
-   "views": 238342,
+   "views": 238425,
    "games": [],
    "description": "＿＿＿＿＿＿＿＿＿＿＿＿ ◆ 各種リンク ￣￣￣￣￣￣￣￣￣￣￣￣ 〈 X / 旧Twitter 〉https://twitter.com/Kanae_2434 〈 Twitch 〉https://www.twitch.tv/kanae_2434 〈 TikTok 〉https:…"
   },
@@ -1543,7 +1559,7 @@
    "startTime": "2026-12-27T09:09:11Z",
    "endTime": "2026-12-27T18:03:33Z",
    "viewers": null,
-   "views": 473365,
+   "views": 473429,
    "games": [],
    "description": "〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰 📝memo 本企画はvaultroom管轄の元、実施配信しております。 〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰 ୨୧お約束 ・話題に出てない配信者さんの名前を出さないでください。 （橘が話題に出したときはいいよ） ・連投コメントはなるべく控えてください…"
   },
@@ -1559,7 +1575,7 @@
    "startTime": "2026-12-27T09:08:11Z",
    "endTime": "2026-12-27T18:02:38Z",
    "viewers": null,
-   "views": 93405,
+   "views": 93424,
    "games": [
     "Minecraft"
    ],
@@ -1577,7 +1593,7 @@
    "startTime": "2026-12-27T14:02:03Z",
    "endTime": "2026-12-27T17:10:07Z",
    "viewers": null,
-   "views": 209845,
+   "views": 209903,
    "games": [],
    "description": "★最新投稿情報はX（旧Twitter）で！《@Otojya》https://twitter.com/otojya ▼2BRO.関連チャンネルリスト 【兄者弟者チャンネルTOP】 https://www.youtube.com/user/norunine 【兄者のゲーム事務所（兄ゲ…"
   },
@@ -1593,7 +1609,7 @@
    "startTime": "2026-12-27T11:02:44Z",
    "endTime": "2026-12-27T16:36:17Z",
    "viewers": null,
-   "views": 166435,
+   "views": 166491,
    "games": [],
    "description": "とても生きる ▼お借りした素敵なイラスト https://x.com/mofumofuririn/status/2137098382216945808?9W=qQBPMuOPdkNkglbbaIE&s=20 ━━━━━━━━━━━━━━━━━━━━━━━━━━ Twitter｜h…"
   },
@@ -1609,7 +1625,7 @@
    "startTime": "2026-12-27T15:01:14Z",
    "endTime": "2026-12-27T16:57:57Z",
    "viewers": null,
-   "views": 315488,
+   "views": 315691,
    "games": [],
    "description": "サムネイラスト：ねこやまさん ⋈ －－－－－－－－－－－－－－－－－－－－－⋈ 🥕Twitter🥕 https://twitter.com/usadapekora ハッシュタグ #ぺこらいぶ でツイート🎶 配信タイトル：Midnight Yakiniku | 深夜焼肉 ストアペー…"
   },
@@ -1625,7 +1641,7 @@
    "startTime": "2026-12-27T14:02:17Z",
    "endTime": "2026-12-27T16:06:36Z",
    "viewers": null,
-   "views": 103011,
+   "views": 103030,
    "games": [],
    "description": "提供：エヌ・シー・ジャパン株式会社 ▼AION2のダウンロードはこちら https://events.ncsoft.jp/26/re/aion2/05/ 『AION2』シーズン2 公式サイト：https://aion2.plaync.com/ja-jp/index?redirec…"
   },
@@ -1641,7 +1657,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 150460,
+   "views": 150701,
    "games": [],
    "description": "年７０回は盛りましたすいません 以下ゲームをプレイしました https://store.steampowered.com/app/5544560/Midnight_Yakiniku_%E6%B7%B1%E5%A4%9C%E7%84%BC%E8%82%89/?l=japanese …"
   },
@@ -1657,7 +1673,7 @@
    "startTime": "2026-12-27T14:08:55Z",
    "endTime": "2026-12-27T14:59:12Z",
    "viewers": null,
-   "views": 186358,
+   "views": 186461,
    "games": [],
    "description": "サムネイラスト：なっちさん ⋈ －－－－－－－－－－－－－－－－－－－－－⋈ 🥕Twitter🥕 https://twitter.com/usadapekora ハッシュタグ #ぺこらいぶ でツイート🎶 配信タイトル：The Staring Man | 凝視男 ストアページ：ht…"
   },
@@ -1673,7 +1689,7 @@
    "startTime": "2026-12-27T12:00:22Z",
    "endTime": "2026-12-27T14:11:28Z",
    "viewers": null,
-   "views": 368193,
+   "views": 368229,
    "games": [],
    "description": "❥・・ ┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈ ・・❥ 🍙にゃんぐこーん オリジナル楽曲🌽 『けもももももも！』 ‣ 配信：https://cover.lnk.to/mpERIk （↓にゃんぐこーんの夏ボイスはこちら↓） ‣ ASMRボイス『あの夏、姉妹と見た青い空』：https:…"
   },
@@ -1689,7 +1705,7 @@
    "startTime": "2026-12-27T09:34:05Z",
    "endTime": "2026-12-27T13:58:56Z",
    "viewers": null,
-   "views": 380190,
+   "views": 380241,
    "games": [],
    "description": "＿＿＿＿＿＿＿＿＿＿＿＿ ◆ 各種リンク ￣￣￣￣￣￣￣￣￣￣￣￣ 〈 X / 旧Twitter 〉https://twitter.com/Kanae_2434 〈 Twitch 〉https://www.twitch.tv/kanae_2434 〈 TikTok 〉https:…"
   },
@@ -1705,7 +1721,7 @@
    "startTime": "2026-12-27T09:02:38Z",
    "endTime": "2026-12-27T13:53:58Z",
    "viewers": null,
-   "views": 107513,
+   "views": 107532,
    "games": [
     "Grand Theft Auto"
    ],
@@ -1723,7 +1739,7 @@
    "startTime": "2026-12-27T13:00:36Z",
    "endTime": "2026-12-27T14:07:15Z",
    "viewers": null,
-   "views": 270621,
+   "views": 270695,
    "games": [],
    "description": "サムネイラスト：トゥーミ＠C109 2日目西2【あ42b】さん ⋈ －－－－－－－－－－－－－－－－－－－－－⋈ 🥕Twitter🥕 https://twitter.com/usadapekora ハッシュタグ #ぺこらいぶ でツイート🎶 配信タイトル：呪ショッピング ストアペー…"
   },
@@ -1739,7 +1755,7 @@
    "startTime": "2026-12-27T11:00:40Z",
    "endTime": "2026-12-27T13:46:51Z",
    "viewers": null,
-   "views": 29502,
+   "views": 29510,
    "games": [
     "Dead by Daylight"
    ],
@@ -1757,7 +1773,7 @@
    "startTime": "2026-12-27T09:02:09Z",
    "endTime": "2026-12-27T12:56:32Z",
    "viewers": null,
-   "views": 305428,
+   "views": 305507,
    "games": [
     "Escape from Tarkov"
    ],
@@ -1775,7 +1791,7 @@
    "startTime": "2026-12-27T11:59:54Z",
    "endTime": "2026-12-27T13:03:02Z",
    "viewers": null,
-   "views": 72385,
+   "views": 72434,
    "games": [],
    "description": "提供：日本マクドナルド 「ハッピーターン」と「シャカシャカポテト」がコラボ！ 「マックフライポテト」をいつもと違う味で楽しめる「シャカシャカポテトハッピーターン味」が期間限定で登場します。 「ハッピーターン」の味わいをマックフライポテトに合わせて楽しんでいただけるよう、 「ハッピ…"
   },
@@ -1791,7 +1807,7 @@
    "startTime": "2026-12-27T11:03:17Z",
    "endTime": "2026-12-27T12:18:36Z",
    "viewers": null,
-   "views": 725975,
+   "views": 726200,
    "games": [],
    "description": "@ShirakamiFubuki ターゲット！今年たくさんわからされたのでみこもわからせたいというのが動機である。フブさん覚悟しておけ―――。 @HoshimachiSuisei @OokamiMio 協力者である。ちなみにまだいる。 💿さくらみこ 2nd Album 🏰 『 B…"
   },
@@ -1807,7 +1823,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 103032,
+   "views": 103209,
    "games": [],
    "description": "暗い海底には何があるのか…。 今回は『海洋恐怖症診断』という海底まで潜るゲームを実況プレイ！ ゲームリンク↓ https://umi.hitorikoubou.com/ ◆全ての金曜ホラーナイトショーはこちら https://www.youtube.com/playlist?li…"
   },
@@ -1823,7 +1839,7 @@
    "startTime": "2026-12-27T12:00:10Z",
    "endTime": "2026-12-27T12:06:45Z",
    "viewers": null,
-   "views": 645655,
+   "views": 646433,
    "games": [],
    "description": "想い出は消えず、みんなの心の中に。 --------------------------------------------- 本家様：僕らは今のなかで https://www.youtube.com/watch?v=vQuP_HWH4Vg inst：すくろーす 様 https:…"
   },
@@ -1839,7 +1855,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 15416,
+   "views": 15429,
    "games": [
     "ポケットモンスター"
    ],
@@ -1857,7 +1873,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 356877,
+   "views": 357268,
    "games": [
     "Minecraft"
    ],
@@ -1875,7 +1891,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 66812,
+   "views": 66853,
    "games": [],
    "description": "どうも、よしなまです。 ↓⟁⟟■■⍜⍾■■⎅⍜ https://x.com/sugi_tea_sugi/status/2135706931163803716 再生リスト https://www.youtube.com/watch?v=7mwpenRvofM&list=PLA1YI…"
   },
@@ -1891,7 +1907,7 @@
    "startTime": "2026-12-27T09:15:10Z",
    "endTime": "2026-12-27T10:08:47Z",
    "viewers": null,
-   "views": 263083,
+   "views": 263354,
    "games": [
     "Minecraft"
    ],
@@ -1909,7 +1925,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 20225,
+   "views": 20246,
    "games": [
     "Apex Legends"
    ],
@@ -1927,7 +1943,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 152497,
+   "views": 152550,
    "games": [],
    "description": "イラスト / せとかね ( https://x.com/setokane_0799 ) 動画 / オムカ ( https://x.com/rexmeltykiss ) ※ホロライブプロダクションから未成年の視聴者の方々へのお願い [カバー 未成年者の方々へ]で検索してお読みいただ…"
   },
@@ -1943,7 +1959,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 26884,
+   "views": 26917,
    "games": [
     "あつまれ どうぶつの森"
    ],
@@ -1961,7 +1977,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 11868,
+   "views": 11992,
    "games": [],
    "description": "Twitch： https://www.twitch.tv/hyoujun6238 X：https://x.com/FIELD_HIROTAKA タイムスタンプ 0:00 本編 1:32:20 ペーさんとの集合まで時間がない #標準 #reshine"
   },
@@ -1977,7 +1993,7 @@
    "startTime": "2026-12-27T03:01:42Z",
    "endTime": "2026-12-27T08:01:14Z",
    "viewers": null,
-   "views": 78802,
+   "views": 78829,
    "games": [
     "Grand Theft Auto"
    ],
@@ -1995,7 +2011,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 24664,
+   "views": 24685,
    "games": [
     "Minecraft"
    ],
@@ -2013,7 +2029,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 10591,
+   "views": 10603,
    "games": [
     "バイオハザード"
    ],
@@ -2031,7 +2047,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 283485,
+   "views": 283712,
    "games": [],
    "description": "この映像を調べる勇気はあるか？ Haunted Echoes: Bodycamは、ボディカメラのレンズを通して描かれる、生々しく閉塞感に満ちたサイコロジカルホラー体験です。すべてが記録されるこの機密作戦で、あなたの任務は現実と悪夢の境界が曖昧になった異常現象を突き止めること。しか…"
   },
@@ -2063,7 +2079,7 @@
    "startTime": "2026-12-27T05:00:59Z",
    "endTime": "2026-12-27T06:58:10Z",
    "viewers": null,
-   "views": 903333,
+   "views": 903365,
    "games": [],
    "description": "いくぞ！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！ サムネイラスト：右左見あむろお🪦さん ⋈ －－－－－－－－－－－－－－－－－－－－－⋈ 🥕Twitter🥕 https://twitter.com/usadapekora ハッ…"
   },
@@ -2079,7 +2095,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 31681,
+   "views": 31713,
    "games": [
     "ゼルダの伝説"
    ],
@@ -2097,7 +2113,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 43683,
+   "views": 43711,
    "games": [],
    "description": "◆勢いは大切 ■この動画の再生リストはこちら https://www.youtube.com/playlist?list=PLNEvOW27Y3io ■メンバーシップ『MENバー』はこちらから https://www.youtube.com/channel/UCJk7u2v3Ib…"
   },
@@ -2113,7 +2129,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 586211,
+   "views": 587253,
    "games": [
     "Minecraft"
    ],
@@ -2131,7 +2147,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 196650,
+   "views": 197113,
    "games": [],
    "description": "◇元配信：＃11 クリスマスだってよ今日 | #VCRSTORY【にじさんじ/叶】 https://www.youtube.com/live/g0tiHrdzcIA ◇チャンネル 叶 @Kanae https://twitter.com/Kanae_2434 https://ww…"
   },
@@ -2147,7 +2163,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 40077,
+   "views": 40097,
    "games": [],
    "description": "◇元配信： ＃12 大型間に合うか～～？ | #VCRSTORY【にじさんじ/叶】 https://www.youtube.com/watch?v=RaD4CJpPiEI ◇チャンネル 叶 @Kanae https://twitter.com/Kanae_2434 https:/…"
   },
@@ -2163,7 +2179,7 @@
    "startTime": "2026-12-26T22:00:30Z",
    "endTime": "2026-12-27T03:00:45Z",
    "viewers": null,
-   "views": 388698,
+   "views": 388712,
    "games": [],
    "description": "タグ #生神もんざえもん​​​​​​​​​​​ --------------------------------------------- ころねTwitter▶https://twitter.com/inugamikorone -------------------------…"
   },
@@ -2179,7 +2195,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 83150,
+   "views": 83210,
    "games": [],
    "description": "次回⇒ https://youtu.be/DcrmQXUN-I8?si=heNGtAmdu_stLlR6 前回⇒https://www.youtube.com/watch?v=uMx5kLobp_s 元配信⇒https://www.youtube.com/watch?v=9sOy…"
   },
@@ -2195,7 +2211,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 105512,
+   "views": 105588,
    "games": [
     "Minecraft"
    ],
@@ -2213,7 +2229,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 192988,
+   "views": 193074,
    "games": [
     "Apex Legends",
     "Grand Theft Auto"
@@ -2232,7 +2248,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 39382,
+   "views": 39399,
    "games": [],
    "description": "◇元配信: ＃11 クリスマスだってよ今日 | #VCRSTORY【にじさんじ/叶】 https://www.youtube.com/live/g0tiHrdzcIA?si=Sy4wsf30J1uExJuv ◇チャンネル 叶 @Kanae https://twitter.com/…"
   },
@@ -2248,7 +2264,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 1444433,
+   "views": 1446556,
    "games": [],
    "description": "◇元配信：＃10 今日は本気マジガチ | #VCRSTORY【にじさんじ/叶】 https://www.youtube.com/live/PVoOx3PQEUo?si=acx60VQ977SCKqXj ◇チャンネル 叶 @Kanae https://twitter.com/Kan…"
   },
@@ -2264,7 +2280,7 @@
    "startTime": "2026-12-26T23:00:27Z",
    "endTime": "2026-12-27T01:10:54Z",
    "viewers": null,
-   "views": 86865,
+   "views": 86885,
    "games": [],
    "description": "▼ぶいすぽっ！ × GALLERIAコラボPC販売中 https://www.dospara.co.jp/gamepc/cts_collab_vspo.html ▼【スポンサー】GALLERIA ブランドサイト:https://galleria.net/"
   },
@@ -2280,7 +2296,7 @@
    "startTime": "2026-12-26T12:01:31Z",
    "endTime": "2026-12-26T13:03:13Z",
    "viewers": null,
-   "views": 1963,
+   "views": 1964,
    "games": [],
    "description": "📢 ˎˊ˗ StellaNight #48 ハッシュタグ → #ラジオステラナイト 今月のトークテーマは「断捨離にまつわるエピソード 」です！ TRPGについての感想コーナーは今回ないです。 ▍お便り・トークテーマの送り先は下記メールフォームにてお待ちしております ↳https:…"
   },
@@ -2312,7 +2328,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 424072,
+   "views": 424131,
    "games": [],
    "description": "〇元配信：【VCR STORY】アイリス王【GTA】#10 https://www.youtube.com/watch?v=9sOytMqYLG8 ※未成年者の視聴者の方々は、下記リンク先の注意事項もご覧ください。 https://www.anycolor.co.jp/notic…"
   },
@@ -2328,7 +2344,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 444478,
+   "views": 444730,
    "games": [],
    "description": "〇元配信：【VCR STORY】ドゥワ貨物列車【GTA】#8 https://www.youtube.com/watch?v=xgjd-ovKr0U ※未成年者の視聴者の方々は、下記リンク先の注意事項もご覧ください。 https://www.anycolor.co.jp/noti…"
   },
@@ -2344,7 +2360,7 @@
    "startTime": "2026-12-26T09:09:28Z",
    "endTime": "2026-12-26T21:11:47Z",
    "viewers": null,
-   "views": 278930,
+   "views": 278940,
    "games": [
     "PUBG"
    ],
@@ -2378,7 +2394,7 @@
    "startTime": "2026-12-26T15:14:37Z",
    "endTime": "2026-12-26T18:46:55Z",
    "viewers": null,
-   "views": 227713,
+   "views": 227762,
    "games": [],
    "description": "＿＿＿＿＿＿＿＿＿＿＿＿ ◆ 各種リンク ￣￣￣￣￣￣￣￣￣￣￣￣ 〈 X / 旧Twitter 〉https://twitter.com/Kanae_2434 〈 Twitch 〉https://www.twitch.tv/kanae_2434 〈 TikTok 〉https:…"
   },
@@ -2394,7 +2410,7 @@
    "startTime": "2026-12-26T12:15:09Z",
    "endTime": "2026-12-26T17:57:54Z",
    "viewers": null,
-   "views": 67240,
+   "views": 67258,
    "games": [],
    "description": "----------------------------------------------------------- gutitubo X - https://twitter.com/gutituvo YouTube Sub - https://www.youtube.com/…"
   },
@@ -2428,7 +2444,7 @@
    "startTime": "2026-12-26T12:07:30Z",
    "endTime": "2026-12-26T18:16:04Z",
    "viewers": null,
-   "views": 158057,
+   "views": 158068,
    "games": [
     "Grand Theft Auto"
    ],
@@ -2446,7 +2462,7 @@
    "startTime": "2026-12-26T09:07:07Z",
    "endTime": "2026-12-26T18:09:50Z",
    "viewers": null,
-   "views": 90857,
+   "views": 90882,
    "games": [
     "Minecraft"
    ],
@@ -2464,7 +2480,7 @@
    "startTime": "2026-12-26T13:37:21Z",
    "endTime": "2026-12-26T18:06:32Z",
    "viewers": null,
-   "views": 590309,
+   "views": 590343,
    "games": [],
    "description": "￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣ 配信に関するツイートは「#くずなま」へ 【お願い】 ・ほかのチャンネルでは内輪ネタは控えてください ・人を不快にさせるような発言はご遠慮下さい ・話題が出ていないときに他の配信で名前を出さないでください ￣…"
   },
@@ -2480,7 +2496,7 @@
    "startTime": "2026-12-26T09:17:02Z",
    "endTime": "2026-12-26T18:04:16Z",
    "viewers": null,
-   "views": 495791,
+   "views": 495860,
    "games": [
     "オーバーウォッチ"
    ],
@@ -2498,7 +2514,7 @@
    "startTime": "2026-12-26T09:28:11Z",
    "endTime": "2026-12-26T18:04:34Z",
    "viewers": null,
-   "views": 384743,
+   "views": 384762,
    "games": [],
    "description": "〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰 📝memo 本企画はvaultroom管轄の元、実施配信しております。 〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰 ୨୧お約束 ・話題に出てない配信者さんの名前を出さないでください。 （橘が話題に出したときはいいよ） ・連投コメントはなるべく控えてください…"
   },
@@ -2514,7 +2530,7 @@
    "startTime": "2026-12-26T06:14:43Z",
    "endTime": "2026-12-26T16:39:44Z",
    "viewers": null,
-   "views": 911486,
+   "views": 911662,
    "games": [
     "Grand Theft Auto"
    ],
@@ -2532,7 +2548,7 @@
    "startTime": "2026-12-26T11:00:20Z",
    "endTime": "2026-12-26T16:56:56Z",
    "viewers": null,
-   "views": 512669,
+   "views": 512695,
    "games": [],
    "description": "❥・・ ┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈ ・・❥ 🍙にゃんぐこーん オリジナル楽曲🌽 『けもももももも！』 ‣ 配信：https://cover.lnk.to/mpERIk （↓にゃんぐこーんの夏ボイスはこちら↓） ‣ ASMRボイス『あの夏、姉妹と見た青い空』：https:…"
   },
@@ -2548,7 +2564,7 @@
    "startTime": "2026-12-26T14:00:27Z",
    "endTime": "2026-12-26T17:00:00Z",
    "viewers": null,
-   "views": 300265,
+   "views": 300324,
    "games": [],
    "description": "🪭 AyaFubuMi 1st Live「百花繚乱あやふぶみ」🪭 【開催日程】 2027年2月13日（土）、14日（日） ＠有明アリーナ 特設サイト / Official Website https://hyakka-ryoran-ayafubumi.hololivepro.co…"
   },
@@ -2564,7 +2580,7 @@
    "startTime": "2026-12-26T11:59:22Z",
    "endTime": "2026-12-26T16:12:19Z",
    "viewers": null,
-   "views": 160117,
+   "views": 160131,
    "games": [],
    "description": "生きる ▼お借りした素敵なイラスト https://x.com/Qnoo99/status/2135586642224406741?SJ=8A6UaDHNoBgEBgBLV1g&s=20 ━━━━━━━━━━━━━━━━━━━━━━━━━━ Twitter｜https://twi…"
   },
@@ -2580,7 +2596,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 382021,
+   "views": 382265,
    "games": [
     "PUBG"
    ],
@@ -2598,7 +2614,7 @@
    "startTime": "2026-12-26T13:00:47Z",
    "endTime": "2026-12-26T14:54:24Z",
    "viewers": null,
-   "views": 314083,
+   "views": 314105,
    "games": [],
    "description": "タグ #生神もんざえもん​​​​​​​​​​​ --------------------------------------------- ころねTwitter▶https://twitter.com/inugamikorone -------------------------…"
   },
@@ -2614,7 +2630,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 275930,
+   "views": 276029,
    "games": [
     "ポケットモンスター"
    ],
@@ -2632,7 +2648,7 @@
    "startTime": "2026-12-26T12:03:21Z",
    "endTime": "2026-12-26T13:37:23Z",
    "viewers": null,
-   "views": 35717,
+   "views": 35727,
    "games": [],
    "description": "誰が来れるかあとでメモる 気に入ったらチャンネル登録しておくれ → https://www.youtube.com/c/Fullcon2525?sub_confirmation=1 ～お願い～ ・コラボ相手、他プレイヤーへの批判、絶対にやめてください。 ・僕が話題に出していない投…"
   },
@@ -2664,7 +2680,7 @@
    "startTime": "2026-12-26T11:00:52Z",
    "endTime": "2026-12-26T13:25:03Z",
    "viewers": null,
-   "views": 817123,
+   "views": 817184,
    "games": [],
    "description": "ｷｬｯｷｬｯｷｬｯｷｬ サムネイラスト：はぐれマッマ ⋈ －－－－－－－－－－－－－－－－－－－－－⋈ 🥕Twitter🥕 https://twitter.com/usadapekora ハッシュタグ #ぺこらいぶ でツイート🎶 ⋈ －－－－－－－－－－－－－－－－－－－－－⋈ …"
   },
@@ -2680,7 +2696,7 @@
    "startTime": "2026-12-26T11:59:40Z",
    "endTime": "2026-12-26T13:23:48Z",
    "viewers": null,
-   "views": 215365,
+   "views": 215499,
    "games": [],
    "description": "ゲーム：https://store.steampowered.com/app/5711870/?l=japanese ★最新投稿情報はX（旧Twitter）で！《@Otojya》https://twitter.com/otojya ▼2BRO.関連チャンネルリスト 【兄者弟者チャ…"
   },
@@ -2696,7 +2712,7 @@
    "startTime": "2026-12-26T07:00:35Z",
    "endTime": "2026-12-26T11:08:04Z",
    "viewers": null,
-   "views": 2499,
+   "views": 2511,
    "games": [
     "スーパーマリオ"
    ],
@@ -2714,7 +2730,7 @@
    "startTime": "2026-12-26T11:03:47Z",
    "endTime": "2026-12-26T12:41:48Z",
    "viewers": null,
-   "views": 498329,
+   "views": 498410,
    "games": [],
    "description": "第一回ゲストは @ShirakamiFubuki 🌽 対談企画！最後はわらしべ交換アリ････！？ 💿さくらみこ 2nd Album 🏰 『 Blooming Cinderella 』通常盤＆完全生産限定盤 2026年10月14日(水) 全国流通 ✨発売中❕🎉 💿https://…"
   },
@@ -2730,7 +2746,7 @@
    "startTime": "2026-12-26T10:58:26Z",
    "endTime": "2026-12-26T12:39:17Z",
    "viewers": null,
-   "views": 354872,
+   "views": 354956,
    "games": [],
    "description": "提供：タカラトミー 『にじなな』の最新情報はこちらでゲット！ ーーーーーーーーーーーーーーーーーーーー ▼『NIJISANJI 7 Colors Card Game』公式HP https://www.takaratomy.co.jp/products... ▼『NIJISANJI…"
   },
@@ -2746,7 +2762,7 @@
    "startTime": "2026-12-26T10:22:36Z",
    "endTime": "2026-12-26T11:44:54Z",
    "viewers": null,
-   "views": 262506,
+   "views": 262643,
    "games": [],
    "description": "★最新投稿情報はX（旧Twitter）で！《@Otojya》https://twitter.com/otojya ▼2BRO.関連チャンネルリスト 【兄者弟者チャンネルTOP】 https://www.youtube.com/user/norunine 【兄者のゲーム事務所（兄ゲ…"
   },
@@ -2762,7 +2778,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 58441,
+   "views": 58464,
    "games": [],
    "description": "【Twitter】 ◆スタンミ：https://twitter.com/sutanmiJPN 【Instagram】 ◆スガワラユウヤ：https://www.instagram.com/sutanmi0423/ ＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ 【ライブ…"
   },
@@ -2778,7 +2794,7 @@
    "startTime": "2026-12-26T11:30:10Z",
    "endTime": "2026-12-26T12:02:00Z",
    "viewers": null,
-   "views": 562141,
+   "views": 562451,
    "games": [
     "Minecraft"
    ],
@@ -2796,7 +2812,7 @@
    "startTime": "2026-12-26T11:15:11Z",
    "endTime": "2026-12-26T11:31:15Z",
    "viewers": null,
-   "views": 239715,
+   "views": 239899,
    "games": [
     "Minecraft"
    ],
@@ -2814,7 +2830,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 92632,
+   "views": 92656,
    "games": [
     "モンスターハンター"
    ],
@@ -2832,7 +2848,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 372143,
+   "views": 372462,
    "games": [],
    "description": "ドパガキの極み。 「DOPAGAKI FINAL FLASH」というゲームです。 単発動画の再生リスト►https://www.youtube.com/playlist?list=PLUydy08ACitF3y5BV5f59GrvC76TowfgV グッズ購入はこちら►http:…"
   },
@@ -2848,7 +2864,7 @@
    "startTime": "2026-12-26T11:00:08Z",
    "endTime": "2026-12-26T11:16:08Z",
    "viewers": null,
-   "views": 160004,
+   "views": 160083,
    "games": [
     "Minecraft"
    ],
@@ -2866,7 +2882,7 @@
    "startTime": "2026-12-26T10:30:11Z",
    "endTime": "2026-12-26T10:46:14Z",
    "viewers": null,
-   "views": 35024,
+   "views": 35047,
    "games": [
     "Minecraft"
    ],
@@ -2900,7 +2916,7 @@
    "startTime": "2026-12-26T10:15:08Z",
    "endTime": "2026-12-26T10:31:13Z",
    "viewers": null,
-   "views": 57001,
+   "views": 57034,
    "games": [
     "Minecraft"
    ],
@@ -2918,7 +2934,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 9503,
+   "views": 9502,
    "games": [
     "ポケットモンスター"
    ],
@@ -2936,7 +2952,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 124759,
+   "views": 124848,
    "games": [],
    "description": "━━━ スタンミからのお知らせ‼︎ ━━━ ■ 冬コミ参加します！ サークル名：スタンミじゃぱん 🗓 12/30(水) コミックマーケット109 📍 東京ビッグサイト 西1ホール 西地区 “め”ブロック－53ab ──────────────── ■ 舞台出演決定！ 🗓 2027…"
   },
@@ -2952,7 +2968,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 40845,
+   "views": 40887,
    "games": [],
    "description": "本編は関連動画から！ 【Don't Drop The Cake】クリスマス・イヴだし、ケーキを運ぼうか【弟者】 #Don't Drop The Cake #弟者 #2BRO"
   },
@@ -2968,7 +2984,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 253237,
+   "views": 253429,
    "games": [
     "Minecraft"
    ],
@@ -2986,7 +3002,7 @@
    "startTime": "2026-12-26T10:00:08Z",
    "endTime": "2026-12-26T10:05:16Z",
    "viewers": null,
-   "views": 274623,
+   "views": 274979,
    "games": [],
    "description": "⛩️死ぬまであなたと一緒 感想：#黒上フブキ マフィア(Mafia)/ 黒上フブキ×鷹嶺ルイ(cover) ▷https://youtu.be/9G2CfzWLRyI ━━━━━━━━━━━━━━━━━━━━━━━ Original：未完成婚姻論 / Dannie May ▷ h…"
   },
@@ -3002,7 +3018,7 @@
    "startTime": "2026-12-26T08:24:28Z",
    "endTime": "2026-12-26T09:52:11Z",
    "viewers": null,
-   "views": 195099,
+   "views": 195168,
    "games": [
     "Dead by Daylight"
    ],
@@ -3070,7 +3086,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 196316,
+   "views": 196567,
    "games": [],
    "description": "プロモーション：株式会社サンリオ 2026/10/29(木)発売の #サンリオパーティランド をプレイ！ パッケージ版数量限定でハローキティのミニマスコットホルダーが付属します。ゲームの世界観をイメージしたネオンカラーで、本作オリジナルの仕様です。 そのほかダウンロード版早期購入…"
   },
@@ -3086,7 +3102,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 86546,
+   "views": 86566,
    "games": [
     "Apex Legends"
    ],
@@ -3104,7 +3120,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 254784,
+   "views": 254895,
    "games": [
     "PUBG"
    ],
@@ -3122,7 +3138,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 69913,
+   "views": 69951,
    "games": [],
    "description": "イルミネーションじゃないこれ！あたり！あたり表現！ @HiguchiKaede @LeosVincent 📹制作者さま モブおじさま https://www.youtube.com/@mobuozisan 💯🦂twitterですわ🦂💯 https://twitter.com/10…"
   },
@@ -3154,7 +3170,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 1765303,
+   "views": 1767019,
    "games": [],
    "description": "たくさんの軌跡がある我々の奇跡もついに最終回。ありがとう奇跡。 キヨ レトルト 牛沢 ガッチマンの 奇跡の Wii Party U 実況 ゲームはこちら ⇒ https://www.nintendo.co.jp/wiiu/anxj/index.html 【チャンネル登録よろっぷ】…"
   },
@@ -3170,7 +3186,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 69288,
+   "views": 69361,
    "games": [
     "バイオハザード"
    ],
@@ -3188,7 +3204,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 33080,
+   "views": 33099,
    "games": [
     "Minecraft"
    ],
@@ -3206,7 +3222,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 166919,
+   "views": 166971,
    "games": [],
    "description": "オーロラ見ながらこの三味線聴けるの贅沢すぎる 【ゴーストオブヨウテイ 再生リスト】https://www.youtube.com/playlist?list=PLyqi9vd697GKTSdVSRrOkBrAY7q_81JgW X(旧Twitter)→https://x.com/…"
   },
@@ -3222,7 +3238,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 11657,
+   "views": 11654,
    "games": [],
    "description": "Twitch： https://www.twitch.tv/hyoujun6238 X：https://x.com/FIELD_HIROTAKA タイムスタンプ 0:00 ダイジェスト 2:22 気持ち良すぎてパチにハマりかける男 1:34:38 現実を突きつけられるサラリーマン…"
   },
@@ -3238,7 +3254,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 64020,
+   "views": 64090,
    "games": [
     "Minecraft"
    ],
@@ -3256,7 +3272,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 90007,
+   "views": 90020,
    "games": [],
    "description": "次回⇒ https://youtu.be/LENwraYd1jA?si=xn5jD0wkygGJVDo0 前回⇒ https://youtu.be/JOv0BRX3MnY?si=o-A_BYiM9au4WrH1 元配信⇒https://www.youtube.com/watch?…"
   },
@@ -3272,7 +3288,7 @@
    "startTime": "2026-12-26T04:01:16Z",
    "endTime": "2026-12-26T05:12:04Z",
    "viewers": null,
-   "views": 46021,
+   "views": 46025,
    "games": [],
    "description": "提供：Koala JP 株式会社 ▼花芽すみれ使用モデル：詳細はこちら！ コアラマットレス PLUS [2nd Gen] https://koalanap.dance/49sIttB コアラソファーベッド CUSHY https://koalanap.dance/3Wztpr8 …"
   },
@@ -3306,7 +3322,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 63261,
+   "views": 63292,
    "games": [],
    "description": "白上フブキ生誕3DLIVE「ふぉっくするーむ!!」 ✦https://www.youtube.com/live/62AgiXDP3tU?si=IswjzDt9E8aPQjCp ━━━━━━━━━━━━━━━━━━━━━━━ 煮ル果実/ブラフマン https://youtu.be/…"
   },
@@ -3338,7 +3354,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 282491,
+   "views": 282590,
    "games": [
     "Apex Legends",
     "Grand Theft Auto"
@@ -3357,7 +3373,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 111162,
+   "views": 111223,
    "games": [
     "Minecraft"
    ],
@@ -3375,7 +3391,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 357950,
+   "views": 358048,
    "games": [
     "PUBG"
    ],
@@ -3393,7 +3409,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 337760,
+   "views": 337918,
    "games": [],
    "description": "またもSNSで話題のブラウザホラーゲームです 後ろから化け物が走ってくる中、正しい鍵を探して玄関を開けるだけのホラーゲーム。まじで焦るね スマホでも遊べます↓ https://kagi-803.bloomy-vine-2763.chatgpt.site/ 動画で予習して自分でもゲ…"
   },
@@ -3425,23 +3441,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 387636,
-   "games": [],
-   "description": "〇元配信：【VCR STORY】コンテナ泥棒【GTA】#9 https://www.youtube.com/watch?v=NlWyZj0gLlw ※未成年者の視聴者の方々は、下記リンク先の注意事項もご覧ください。 https://www.anycolor.co.jp/notic…"
-  },
-  {
-   "videoId": "DUlOEv4Md-k",
-   "channelId": "UCSFCh5NL4qXrAy9u-u2lX3g",
-   "channelName": "Kuzuha Channel",
-   "title": "【VCR STORY】ぺいんとを狙うNPC達【葛葉/にじさんじ/切り抜き】",
-   "status": "video",
-   "thumbnail": "https://i.ytimg.com/vi/DUlOEv4Md-k/mqdefault.jpg",
-   "publishedAt": "2026-12-25T22:31:24Z",
-   "scheduledStart": null,
-   "startTime": null,
-   "endTime": null,
-   "viewers": null,
-   "views": 228886,
+   "views": 387781,
    "games": [],
    "description": "〇元配信：【VCR STORY】コンテナ泥棒【GTA】#9 https://www.youtube.com/watch?v=NlWyZj0gLlw ※未成年者の視聴者の方々は、下記リンク先の注意事項もご覧ください。 https://www.anycolor.co.jp/notic…"
   },
@@ -3457,7 +3457,7 @@
    "startTime": "2026-12-25T09:05:54Z",
    "endTime": "2026-12-25T19:57:34Z",
    "viewers": null,
-   "views": 257686,
+   "views": 257689,
    "games": [
     "PUBG"
    ],
@@ -3493,7 +3493,7 @@
    "startTime": "2026-12-25T09:41:09Z",
    "endTime": "2026-12-25T18:05:03Z",
    "viewers": null,
-   "views": 1133633,
+   "views": 1133717,
    "games": [],
    "description": "￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣ 配信に関するツイートは「#くずなま」へ 【お願い】 ・ほかのチャンネルでは内輪ネタは控えてください ・人を不快にさせるような発言はご遠慮下さい ・話題が出ていないときに他の配信で名前を出さないでください ￣…"
   },
@@ -3509,7 +3509,7 @@
    "startTime": "2026-12-25T09:31:50Z",
    "endTime": "2026-12-25T18:07:00Z",
    "viewers": null,
-   "views": 92178,
+   "views": 92195,
    "games": [
     "Minecraft"
    ],
@@ -3527,7 +3527,7 @@
    "startTime": "2026-12-25T10:37:04Z",
    "endTime": "2026-12-25T18:06:30Z",
    "viewers": null,
-   "views": 466730,
+   "views": 466780,
    "games": [
     "オーバーウォッチ"
    ],
@@ -3545,7 +3545,7 @@
    "startTime": "2026-12-25T10:03:33Z",
    "endTime": "2026-12-25T18:02:30Z",
    "viewers": null,
-   "views": 483921,
+   "views": 483959,
    "games": [],
    "description": "＿＿＿＿＿＿＿＿＿＿＿＿ ◆ 各種リンク ￣￣￣￣￣￣￣￣￣￣￣￣ 〈 X / 旧Twitter 〉https://twitter.com/Kanae_2434 〈 Twitch 〉https://www.twitch.tv/kanae_2434 〈 TikTok 〉https:…"
   },
@@ -3561,7 +3561,7 @@
    "startTime": "2026-12-25T12:29:31Z",
    "endTime": "2026-12-25T18:02:26Z",
    "viewers": null,
-   "views": 66981,
+   "views": 67000,
    "games": [],
    "description": "メンバー（順不同・敬称略）: マジたくさん ----------------------------------------------------------- gutitubo X - https://twitter.com/gutituvo YouTube Sub - ht…"
   },
@@ -3577,7 +3577,7 @@
    "startTime": "2026-12-25T12:13:03Z",
    "endTime": "2026-12-25T18:03:49Z",
    "viewers": null,
-   "views": 278413,
+   "views": 278414,
    "games": [],
    "description": "〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰 📝memo 本企画はvaultroom管轄の元、実施配信しております。 〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰 ୨୧お約束 ・話題に出てない配信者さんの名前を出さないでください。 （橘が話題に出したときはいいよ） ・連投コメントはなるべく控えてください…"
   },
@@ -3593,7 +3593,7 @@
    "startTime": "2026-12-25T11:33:07Z",
    "endTime": "2026-12-25T18:02:22Z",
    "viewers": null,
-   "views": 221367,
+   "views": 221417,
    "games": [],
    "description": "水生ではないです。 グッズ購入はこちら►http://pockysweets-store.jp Twitter►https://twitter.com/Pocky_sweets Instagram►https://instagram.com/pockysweets サブチャンネル…"
   },
@@ -3609,7 +3609,7 @@
    "startTime": "2026-12-25T15:45:48Z",
    "endTime": "2026-12-25T17:07:36Z",
    "viewers": null,
-   "views": 218349,
+   "views": 218355,
    "games": [],
    "description": "🪭 AyaFubuMi 1st Live「百花繚乱あやふぶみ」🪭 【開催日程】 2027年2月13日（土）、14日（日） ＠有明アリーナ 特設サイト / Official Website https://hyakka-ryoran-ayafubumi.hololivepro.co…"
   },
@@ -3677,7 +3677,7 @@
    "startTime": "2026-12-25T09:57:31Z",
    "endTime": "2026-12-25T14:40:39Z",
    "viewers": null,
-   "views": 289036,
+   "views": 289057,
    "games": [],
    "description": "うおおおおおおおおおおおおお ▼お借りした素敵なイラスト https://x.com/burg_play/status/2136234316174881096?R5=5nH5akQjZMQ2qoeaBQY&s=20 ━━━━━━━━━━━━━━━━━━━━━━━━━━ Twitt…"
   },
@@ -3693,7 +3693,7 @@
    "startTime": "2026-12-25T14:00:55Z",
    "endTime": "2026-12-25T15:07:19Z",
    "viewers": null,
-   "views": 1095563,
+   "views": 1095779,
    "games": [],
    "description": "永遠 エッセイが出ました https://www.kadokawa.co.jp/product/322107001226/ スタンプが出ました https://store.line.me/stickershop/product/37184340/ja グッズはこちらから http…"
   },
@@ -3709,7 +3709,7 @@
    "startTime": "2026-12-25T08:01:26Z",
    "endTime": "2026-12-25T14:30:44Z",
    "viewers": null,
-   "views": 1855954,
+   "views": 1855974,
    "games": [],
    "description": "ひとりきりのクリスマスイブ ⋈ －－－－－－－－－－－－－－－－－－－－－⋈ 🥕Twitter🥕 https://twitter.com/usadapekora ハッシュタグ #ぺこらいぶ でツイート🎶 ⋈ －－－－－－－－－－－－－－－－－－－－－⋈ ▷メンバーシップはじめまし…"
   },
@@ -3725,7 +3725,7 @@
    "startTime": "2026-12-25T12:00:08Z",
    "endTime": "2026-12-25T13:27:25Z",
    "viewers": null,
-   "views": 842295,
+   "views": 842402,
    "games": [],
    "description": "🎄さくらみこ @SakuraMiko 🎄大神ミオ @OokamiMio 🎄宝鐘マリン @HoushouMarine 🎄常闇トワ @TokoyamiTowa 🎄桃鈴ねね @MomosuzuNene 🎄輪堂千速 @RindoChihaya 🎄響咲リオナ @IsakiRiona #メリ…"
   },
@@ -3741,7 +3741,7 @@
    "startTime": "2026-12-25T12:02:11Z",
    "endTime": "2026-12-25T13:34:33Z",
    "viewers": null,
-   "views": 80083,
+   "views": 80104,
    "games": [],
    "description": "メリークリスマス。中岡サンタです。 親戚関係で故あり、先祖代々伝わる家宝を処分することにした。 いつも幕末志士を応援してくれている視聴者の皆様にあげるのであれば、悔いはない。 億を超えるものがあると信じている。 ～視聴者プレゼントシリーズ～ Part3 : この放送 Part2 …"
   },
@@ -3773,7 +3773,7 @@
    "startTime": "2026-12-25T13:30:08Z",
    "endTime": "2026-12-25T15:42:08Z",
    "viewers": null,
-   "views": 116255,
+   "views": 116356,
    "games": [],
    "description": "恐怖のおばあちゃんとのクリスマス。 今回は「Granny Christmas」と「GRANNY RE１＆２」のホラーゲームを金曜ホラーナイトショーとして放送！ 数年前に公開した３本の動画を多少再編集して金曜ロードショーのように放送！ 皆で観るこの企画を時々金曜に行っております。 …"
   },
@@ -3789,7 +3789,7 @@
    "startTime": "2026-12-25T10:29:43Z",
    "endTime": "2026-12-25T13:03:13Z",
    "viewers": null,
-   "views": 220445,
+   "views": 220202,
    "games": [],
    "description": "★最新投稿情報はX（旧Twitter）で！《@Otojya》https://twitter.com/otojya ▼2BRO.関連チャンネルリスト 【兄者弟者チャンネルTOP】 https://www.youtube.com/user/norunine 【兄者のゲーム事務所（兄ゲ…"
   },
@@ -3805,7 +3805,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 200277,
+   "views": 200403,
    "games": [],
    "description": "鍼治療してもらいました 俺の体に起きた変化とは 撮影協力： 市ヶ谷 [鍼灸治療院 Breath] さん https://breath89.jp/ ★チャンネル登録→http://goo.gl/p93Mu0 ★Twitter→https://twitter.com/mokoulis…"
   },
@@ -3821,7 +3821,7 @@
    "startTime": "2026-12-25T09:12:28Z",
    "endTime": "2026-12-25T11:38:47Z",
    "viewers": null,
-   "views": 233140,
+   "views": 233221,
    "games": [],
    "description": "〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰 📝memo 〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰 ୨୧お約束 ・話題に出てない配信者さんの名前を出さないでください。 （橘が話題に出したときはいいよ） ・連投コメントはなるべく控えてください。 ・伝書鳩しないでください。 ・不適切な表現や公序良俗に反…"
   },
@@ -3837,7 +3837,7 @@
    "startTime": "2026-12-25T09:17:25Z",
    "endTime": "2026-12-25T11:24:42Z",
    "viewers": null,
-   "views": 122085,
+   "views": 122086,
    "games": [],
    "description": "イラスト:@simuyutou さんありがとう *⑅┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈⑅* ≪お願い≫ ・配信内容に関係のないコメントはお控えください。 ・話題に出てない配信者さんの名前を出さないでください。 ・他の方のチャンネルで無闇にすみれの名前を出さないでください。…"
   },
@@ -3853,7 +3853,7 @@
    "startTime": "2026-12-25T07:00:10Z",
    "endTime": "2026-12-25T09:08:11Z",
    "viewers": null,
-   "views": 1531,
+   "views": 1533,
    "games": [],
    "description": "本日は、インディーゲーム『アビスの宝石職人』を実況プレイ！ インディーゲーム専門Vtuberのしろこりが魅力を追っていきます。 地下都市で没落した宝石店を受け継ぐ経営シミュレーションゲーム。鉱石の鑑定や採掘、宝石のカット、アクセサリーのデザインと制作を手がけます。さまざまな客の依…"
   },
@@ -3869,7 +3869,7 @@
    "startTime": "2026-12-25T09:59:40Z",
    "endTime": "2026-12-25T11:16:41Z",
    "viewers": null,
-   "views": 296545,
+   "views": 296574,
    "games": [],
    "description": "Play Game : 日本事故物件監視協会3 Japan Stigmatized Property ( steam ) タグ #生神もんざえもん​​​​​​​​​​​ --------------------------------------------- ころねレトロゲーム…"
   },
@@ -3885,7 +3885,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 13539,
+   "views": 13537,
    "games": [
     "ポケットモンスター"
    ],
@@ -3903,7 +3903,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 162211,
+   "views": 162271,
    "games": [
     "Minecraft"
    ],
@@ -3921,7 +3921,7 @@
    "startTime": "2026-12-25T09:15:09Z",
    "endTime": "2026-12-25T10:03:55Z",
    "viewers": null,
-   "views": 645216,
+   "views": 645436,
    "games": [
     "Minecraft"
    ],
@@ -3939,7 +3939,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 6389,
+   "views": 6393,
    "games": [],
    "description": "◆Lazy Witch's Factory（中編ゲームシリーズ）再生リスト https://www.youtube.com/playlist?list=PL1CfXAv51Pe1LdvRNGdsJ6922yVSUEjHj ◆Steam新作ゲームなど再生リスト https://ww…"
   },
@@ -3955,7 +3955,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 18700,
+   "views": 18706,
    "games": [],
    "description": "Twitch： https://www.twitch.tv/hyoujun6238 X：https://x.com/FIELD_HIROTAKA タイムスタンプ 0:00 ダイジェスト 1:03 本編 11:19 タイトなジーンズ 1:47:42 卵料理 2:26:58 nash…"
   },
@@ -3971,7 +3971,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 635242,
+   "views": 635359,
    "games": [
     "Minecraft"
    ],
@@ -3989,7 +3989,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 230646,
+   "views": 230820,
    "games": [
     "PUBG"
    ],
@@ -4023,7 +4023,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 241379,
+   "views": 241515,
    "games": [
     "Minecraft"
    ],
@@ -4041,7 +4041,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 45262,
+   "views": 45265,
    "games": [
     "Apex Legends",
     "崩壊：スターレイル",
@@ -4061,7 +4061,7 @@
    "startTime": "2026-12-25T09:00:09Z",
    "endTime": "2026-12-25T09:06:03Z",
    "viewers": null,
-   "views": 194053,
+   "views": 194111,
    "games": [],
    "description": "『Unready World』 Streaming / Download：https://linkco.re/azPspHRT ▼Music Credit vocal：橘ひなの 作詞：佐々倉有吾 作曲：佐々倉有吾 編曲：佐々倉有吾 Guitar：REIRI Bass：本田光史郎 …"
   },
@@ -4077,7 +4077,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 68103,
+   "views": 68120,
    "games": [
     "Minecraft"
    ],
@@ -4095,7 +4095,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 10476,
+   "views": 10426,
    "games": [
     "バイオハザード"
    ],
@@ -4113,7 +4113,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 276773,
+   "views": 277000,
    "games": [],
    "description": "メリークリスマース！！ これまでのフジサンタのクリスマスプレゼントをまとめてみたよ！ どの様にして彼は壊れていったのか、振り返っていきましょう。 【フジサンタの歴史】 2017年→ https://youtu.be/w3W0QYe1n8Y 2018年→ https://youtu…"
   },
@@ -4129,7 +4129,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 336117,
+   "views": 336323,
    "games": [],
    "description": "ヤンデレとデスゲームは慣れてます。お酒は飲んだら終わります。 『PUKEY GODDESS SHOT TRICK』実況プレイ チャンネル登録よろしくどうぞ！⇒http://goo.gl/OZrD3u 【コメント＆高評価頂けると嬉しいです】 ※ネタバレを含みます https://s…"
   },
@@ -4145,7 +4145,7 @@
    "startTime": "2026-12-25T04:02:00Z",
    "endTime": "2026-12-25T06:03:29Z",
    "viewers": null,
-   "views": 41867,
+   "views": 41856,
    "games": [
     "モンスターハンター"
    ],
@@ -4163,7 +4163,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 1000612,
+   "views": 1000718,
    "games": [
     "Minecraft"
    ],
@@ -4181,7 +4181,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 93255,
+   "views": 93271,
    "games": [
     "モンスターハンター"
    ],
@@ -4199,7 +4199,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 289221,
+   "views": 289277,
    "games": [
     "Apex Legends",
     "Grand Theft Auto"
@@ -4234,7 +4234,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 27829,
+   "views": 27838,
    "games": [
     "Grand Theft Auto"
    ],
@@ -4270,7 +4270,7 @@
    "startTime": "2026-12-24T22:00:22Z",
    "endTime": "2026-12-24T23:05:20Z",
    "viewers": null,
-   "views": 314481,
+   "views": 314500,
    "games": [],
    "description": "Play Game : EVERYONE'S TIER LIST! ( steam ) タグ #クリスマスむかえ隊 --------------------------------------------- ころねTwitter▶https://twitter.com/inuga…"
   },
@@ -4285,8 +4285,8 @@
    "scheduledStart": "2026-12-25T09:00:00Z",
    "startTime": "2026-12-25T09:01:21Z",
    "endTime": null,
-   "viewers": 385,
-   "views": 1511161,
+   "viewers": 404,
+   "views": 1512828,
    "games": [],
    "description": "毎日みこちのコンテンツを視聴できるステーション開設！🎉🌸 ⪩⪨ お知らせ/ɪɴғᴏ ￣￣￣￣￣￣￣￣￣￣￣￣￣ 💿さくらみこ 2nd Album 🏰 『 Blooming Cinderella 』通常盤＆完全生産限定盤 2026年10月14日(水) 全国流通 ✨発売中❕🎉 htt…"
   },
@@ -4302,7 +4302,7 @@
    "startTime": "2026-12-24T09:38:33Z",
    "endTime": "2026-12-24T18:13:00Z",
    "viewers": null,
-   "views": 1102519,
+   "views": 1102572,
    "games": [],
    "description": "￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣ 配信に関するツイートは「#くずなま」へ 【お願い】 ・ほかのチャンネルでは内輪ネタは控えてください ・人を不快にさせるような発言はご遠慮下さい ・話題が出ていないときに他の配信で名前を出さないでください ￣…"
   },
@@ -4352,7 +4352,7 @@
    "startTime": "2026-12-24T09:37:26Z",
    "endTime": "2026-12-24T18:02:12Z",
    "viewers": null,
-   "views": 505617,
+   "views": 505626,
    "games": [],
    "description": "＿＿＿＿＿＿＿＿＿＿＿＿ ◆ 各種リンク ￣￣￣￣￣￣￣￣￣￣￣￣ 〈 X / 旧Twitter 〉https://twitter.com/Kanae_2434 〈 Twitch 〉https://www.twitch.tv/kanae_2434 〈 TikTok 〉https:…"
   },
@@ -4386,7 +4386,7 @@
    "startTime": "2026-12-24T12:03:03Z",
    "endTime": "2026-12-24T18:09:29Z",
    "viewers": null,
-   "views": 208208,
+   "views": 208242,
    "games": [
     "スーパーマリオ"
    ],
@@ -4404,7 +4404,7 @@
    "startTime": "2026-12-24T12:56:36Z",
    "endTime": "2026-12-24T18:13:22Z",
    "viewers": null,
-   "views": 354135,
+   "views": 354166,
    "games": [
     "オーバーウォッチ"
    ],
@@ -4438,7 +4438,7 @@
    "startTime": "2026-12-24T14:42:15Z",
    "endTime": "2026-12-24T18:09:16Z",
    "viewers": null,
-   "views": 204398,
+   "views": 204409,
    "games": [],
    "description": "〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰 📝memo 本企画はvaultroom管轄の元、実施配信しております。 〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰 ୨୧お約束 ・話題に出てない配信者さんの名前を出さないでください。 （橘が話題に出したときはいいよ） ・連投コメントはなるべく控えてください…"
   },
@@ -4488,7 +4488,7 @@
    "startTime": "2026-12-24T11:09:11Z",
    "endTime": "2026-12-24T16:33:50Z",
    "viewers": null,
-   "views": 84538,
+   "views": 84535,
    "games": [],
    "description": "illustration : @ nqc075 様！ ▼ぶいすぽっ！ × GALLERIAコラボPC販売中 https://www.dospara.co.jp/gamepc/cts_collab_vspo.html ▼【スポンサー】GALLERIA ブランドサイト:https:/…"
   },
@@ -4523,7 +4523,7 @@
    "startTime": "2026-12-24T13:02:32Z",
    "endTime": "2026-12-24T16:12:27Z",
    "viewers": null,
-   "views": 97206,
+   "views": 97208,
    "games": [],
    "description": "Christmas♡飲酒と🍗✨ ♡かわいいわたくしをえがいてくださったかた nisikiyuno さま ⚠わたくしお嬢様を目指している過程におりますわ！ ⚠本当にゲームが下手ですわ。ご了承くださいませ！ 感想💬は #サロメ満点配信ですわ でツイート🐔❤ 💯🦂twitterですわ🦂…"
   },
@@ -4539,7 +4539,7 @@
    "startTime": "2026-12-24T11:50:46Z",
    "endTime": "2026-12-24T14:56:59Z",
    "viewers": null,
-   "views": 20369,
+   "views": 20384,
    "games": [
     "バイオハザード"
    ],
@@ -4557,7 +4557,7 @@
    "startTime": "2026-12-24T11:59:56Z",
    "endTime": "2026-12-24T14:33:26Z",
    "viewers": null,
-   "views": 284029,
+   "views": 284058,
    "games": [],
    "description": "★最新投稿情報はX（旧Twitter）で！《@Otojya》https://twitter.com/otojya ▼2BRO.関連チャンネルリスト 【兄者弟者チャンネルTOP】 https://www.youtube.com/user/norunine 【兄者のゲーム事務所（兄ゲ…"
   },
@@ -4573,7 +4573,7 @@
    "startTime": "2026-12-24T13:02:33Z",
    "endTime": "2026-12-24T14:44:15Z",
    "viewers": null,
-   "views": 267967,
+   "views": 267976,
    "games": [],
    "description": "#狐族密会 尾丸ポルカ ‪@OmaruPolka‬ ━━━━━━━━━━━━━━━━━━━━━━━ ホロライブプロダクション公式アプリ「ホロプラス」のダウンロードはこちら！ https://holoplus.com/install.html?utm... 『hololive Dr…"
   },
@@ -4589,7 +4589,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 158080,
+   "views": 158108,
    "games": [],
    "description": "１０億あったら何しますか？ 以下のゲームをプレイしました https://store.steampowered.com/app/5472080/SHRED_A_BILLION/?l=japanese ★チャンネル登録→http://goo.gl/p93Mu0 ★Twitter→h…"
   },
@@ -4621,7 +4621,7 @@
    "startTime": "2026-12-24T11:01:26Z",
    "endTime": "2026-12-24T13:43:48Z",
    "viewers": null,
-   "views": 1612465,
+   "views": 1612493,
    "games": [],
    "description": "誰か！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！ #PR #今夜もコカコーラがついている 提供：日本コカ･コーラ株式会社 コカ･コーラさんからのギフトBOXも開けるぺこ！コカ･コーラの用意も忘れずに！ ⋈ …"
   },
@@ -4637,7 +4637,7 @@
    "startTime": "2026-12-24T10:02:28Z",
    "endTime": "2026-12-24T13:02:31Z",
    "viewers": null,
-   "views": 98011,
+   "views": 97995,
    "games": [
     "スーパーマリオ"
    ],
@@ -4655,7 +4655,7 @@
    "startTime": "2026-12-24T11:01:13Z",
    "endTime": "2026-12-24T12:42:39Z",
    "viewers": null,
-   "views": 145887,
+   "views": 145914,
    "games": [],
    "description": "プロモーション：Elementa ▼『白銀の城』好評配信中 https://urlhe.com/53rzl 【白銀の城 公式SNSリンク】 ・公式サイト：https://silverpalace.elementagames.co... ・公式X（旧Twitter）：https:/…"
   },
@@ -4687,7 +4687,7 @@
    "startTime": "2026-12-24T10:38:57Z",
    "endTime": "2026-12-24T12:00:49Z",
    "viewers": null,
-   "views": 33553,
+   "views": 33580,
    "games": [],
    "description": "ゲンカイ通信の時間だ！ ----------------------------------------------------------- gutitubo X - https://twitter.com/gutituvo YouTube Sub - https://www.…"
   },
@@ -4703,7 +4703,7 @@
    "startTime": "2026-12-24T09:32:14Z",
    "endTime": "2026-12-24T11:43:48Z",
    "viewers": null,
-   "views": 197430,
+   "views": 197487,
    "games": [],
    "description": "★最新投稿情報はX（旧Twitter）で！《@Otojya》https://twitter.com/otojya ▼2BRO.関連チャンネルリスト 【兄者弟者チャンネルTOP】 https://www.youtube.com/user/norunine 【兄者のゲーム事務所（兄ゲ…"
   },
@@ -4719,7 +4719,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 1072795,
+   "views": 1072964,
    "games": [],
    "description": "【Twitter】 ◆スタンミ：https://twitter.com/sutanmiJPN 【Instagram】 ◆スガワラユウヤ：https://www.instagram.com/sutanmi0423/ ＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ 【ライブ…"
   },
@@ -4735,7 +4735,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 73819,
+   "views": 73842,
    "games": [],
    "description": "『ゲンカイエキスポ』開催決定！ 📍TOYOTA ARENA TOKYO 📅2027/4/10(土)・4/11(日) 📝https://gnmd.jp/4AlKoMw 🔗https://x.com/GENKAI_EXPO ------------------------------…"
   },
@@ -4751,7 +4751,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 162217,
+   "views": 162242,
    "games": [
     "PUBG"
    ],
@@ -4769,7 +4769,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 181052,
+   "views": 181110,
    "games": [],
    "description": "━━━ スタンミからのお知らせ‼︎ ━━━ ■ 冬コミ参加します！ サークル名：スタンミじゃぱん 🗓 12/30(水) コミックマーケット109 📍 東京ビッグサイト 西1ホール 西地区 “め”ブロック－53ab ──────────────── ■ 舞台出演決定！ 🗓 2027…"
   },
@@ -4785,7 +4785,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 43122,
+   "views": 43119,
    "games": [],
    "description": "◆バズリ飯 流行レシピ ズボラ飯再生リスト https://www.youtube.com/playlist?list=PL1CfXAv51Pe2X5Nku1azWhL0vRUhDTtqD ＝＝＝＝＝＝ スナザメです。チャンネル登録お願いします！ https://www.yout…"
   },
@@ -4817,7 +4817,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 95647,
+   "views": 95669,
    "games": [
     "モンスターハンター"
    ],
@@ -4869,7 +4869,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 144728,
+   "views": 144755,
    "games": [],
    "description": "━━━ スタンミからのお知らせ‼︎ ━━━ ■ 冬コミ参加します！ サークル名：スタンミじゃぱん 🗓 12/30(水) コミックマーケット109 📍 東京ビッグサイト 西1ホール 西地区 “め”ブロック－53ab ──────────────── ■ 舞台出演決定！ 🗓 2027…"
   },
@@ -4885,7 +4885,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 114885,
+   "views": 114924,
    "games": [],
    "description": "恐怖のクリスマス…。 今回は『FEAR NOT』という海外のホラーゲームを実況プレイ！ ◆全ての金曜ホラーナイトショーはこちら https://www.youtube.com/playlist?list=PLlRsOti1FgpSSTn7Q3uppQbk60JGmBYJx ◆チャ…"
   },
@@ -4901,7 +4901,7 @@
    "startTime": "2026-12-24T09:15:08Z",
    "endTime": "2026-12-24T10:33:38Z",
    "viewers": null,
-   "views": 468886,
+   "views": 468941,
    "games": [
     "Minecraft"
    ],
@@ -4919,7 +4919,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 673282,
+   "views": 673360,
    "games": [
     "Apex Legends"
    ],
@@ -4937,7 +4937,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 302985,
+   "views": 303063,
    "games": [
     "Minecraft"
    ],
@@ -4955,7 +4955,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 12670,
+   "views": 12692,
    "games": [],
    "description": "Twitch： https://www.twitch.tv/hyoujun6238 X：https://x.com/FIELD_HIROTAKA タイムスタンプ 0:00 ダイジェスト 3:24 本編 28:24 1000回転沼の始まり 1:38:17 閉店までに間に合うのか #…"
   },
@@ -4971,7 +4971,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 1715739,
+   "views": 1716490,
    "games": [],
    "description": "メリクリ（BoA） リズム天国 ミラクルスターズ 実況 ゲームはこちら ⇒ https://www.nintendo.com/jp/switch/bflta/index.html 【チャンネル登録よろっぷ】 http://goo.gl/zcqUED 【ツイッター】 http://…"
   },
@@ -4987,7 +4987,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 83992,
+   "views": 84014,
    "games": [],
    "description": "クリスマス記念ホラゲとして、首が3つある凶悪なサンタが襲ってくる『THREE-HEADED SANTA: The Awakening』を実況していきます。 ガレージにランボルギーニを所有する大富豪の男が、なぜか全裸でクリスマスツリーの飾り付けを始めるところから悪夢が始まる･･･ …"
   },
@@ -5003,7 +5003,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 26879,
+   "views": 26889,
    "games": [
     "Minecraft"
    ],
@@ -5021,7 +5021,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 204516,
+   "views": 204555,
    "games": [],
    "description": "それでも人は人に期待するのをなかなかやめられないのだ 【ゴーストオブヨウテイ 再生リスト】https://www.youtube.com/playlist?list=PLyqi9vd697GKTSdVSRrOkBrAY7q_81JgW X(旧Twitter)→https://x.…"
   },
@@ -5037,7 +5037,7 @@
    "startTime": "2026-12-24T07:01:06Z",
    "endTime": "2026-12-24T07:20:24Z",
    "viewers": null,
-   "views": 216257,
+   "views": 216263,
    "games": [],
    "description": "主催 @IsakiRiona @KoganeiNiko 次は @Robocosan 💿さくらみこ 2nd Album 🏰 『 Blooming Cinderella 』通常盤＆完全生産限定盤 2026年10月14日(水) 全国流通 ✨発売中❕🎉 💿https://cover.ln…"
   },
@@ -5053,7 +5053,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 308255,
+   "views": 308316,
    "games": [],
    "description": "学校最終日、誰かがあなたをずっと見ていた。 すると、見知らぬ人があなたのドアをノックした。 すると、黒い車があなたの横に停車した。 『恐れるな：クリスマスの夜』は、クリスマスの本当の意味は何なのか疑問に思う少年を主人公にした、一人称視点の短編ホラー物語です。 steamで配信中↓…"
   },
@@ -5069,7 +5069,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 264733,
+   "views": 264927,
    "games": [
     "Apex Legends",
     "原神"
@@ -5122,7 +5122,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 26324,
+   "views": 26331,
    "games": [],
    "description": "うまく噛み合わず進んだ時の苦肉の策だな～。 BpBのリスト https://www.youtube.com/playlist?list=PLi_NwIegR1A-d6dsBZ0g63ozxbE98t1EA 配信はTwitchでやっています。 https://www.twitch.…"
   },
@@ -5138,7 +5138,7 @@
    "startTime": "2026-12-23T14:04:31Z",
    "endTime": "2026-12-23T21:25:24Z",
    "viewers": null,
-   "views": 734208,
+   "views": 734242,
    "games": [],
    "description": "￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣ 配信に関するツイートは「#くずなま」へ 【お願い】 ・ほかのチャンネルでは内輪ネタは控えてください ・人を不快にさせるような発言はご遠慮下さい ・話題が出ていないときに他の配信で名前を出さないでください ￣…"
   },
@@ -5186,7 +5186,7 @@
    "startTime": "2026-12-23T09:19:45Z",
    "endTime": "2026-12-23T19:53:21Z",
    "viewers": null,
-   "views": 212328,
+   "views": 212336,
    "games": [
     "PUBG"
    ],
@@ -5236,7 +5236,7 @@
    "startTime": "2026-12-23T09:11:50Z",
    "endTime": "2026-12-23T18:02:54Z",
    "viewers": null,
-   "views": 94118,
+   "views": 94078,
    "games": [
     "Minecraft"
    ],
@@ -5288,7 +5288,7 @@
    "startTime": "2026-12-23T10:01:10Z",
    "endTime": "2026-12-23T18:05:12Z",
    "viewers": null,
-   "views": 315237,
+   "views": 315247,
    "games": [],
    "description": "うおおおおおおおおおおおおおお ▼お借りした素敵なイラスト https://x.com/wwybt1/status/2135021471944917130?a=B-Ia7ypdnbTu_nqgeMI&s=20 ━━━━━━━━━━━━━━━━━━━━━━━━━━ Twitter｜…"
   },
@@ -5304,7 +5304,7 @@
    "startTime": "2026-12-23T09:17:19Z",
    "endTime": "2026-12-23T18:05:00Z",
    "viewers": null,
-   "views": 596399,
+   "views": 596417,
    "games": [
     "オーバーウォッチ"
    ],
@@ -5356,7 +5356,7 @@
    "startTime": "2026-12-23T14:07:48Z",
    "endTime": "2026-12-23T18:00:45Z",
    "viewers": null,
-   "views": 256418,
+   "views": 256438,
    "games": [],
    "description": "＿＿＿＿＿＿＿＿＿＿＿＿ ◆ 各種リンク ￣￣￣￣￣￣￣￣￣￣￣￣ 〈 X / 旧Twitter 〉https://twitter.com/Kanae_2434 〈 Twitch 〉https://www.twitch.tv/kanae_2434 〈 TikTok 〉https:…"
   },
@@ -5388,7 +5388,7 @@
    "startTime": "2026-12-23T12:00:25Z",
    "endTime": "2026-12-23T16:28:43Z",
    "viewers": null,
-   "views": 346664,
+   "views": 346672,
    "games": [
     "7 Days to Die"
    ],
@@ -5406,7 +5406,7 @@
    "startTime": "2026-12-23T12:00:04Z",
    "endTime": "2026-12-23T16:32:09Z",
    "viewers": null,
-   "views": 220314,
+   "views": 220333,
    "games": [
     "7 Days to Die"
    ],
@@ -5474,7 +5474,7 @@
    "startTime": "2026-12-23T12:00:26Z",
    "endTime": "2026-12-23T15:22:35Z",
    "viewers": null,
-   "views": 364454,
+   "views": 364469,
    "games": [],
    "description": "🪭 AyaFubuMi 1st Live「百花繚乱あやふぶみ」🪭 【開催日程】 2027年2月13日（土）、14日（日） ＠有明アリーナ 特設サイト / Official Website https://hyakka-ryoran-ayafubumi.hololivepro.co…"
   },
@@ -5490,7 +5490,7 @@
    "startTime": "2026-12-23T13:01:22Z",
    "endTime": "2026-12-23T14:37:55Z",
    "viewers": null,
-   "views": 58169,
+   "views": 58173,
    "games": [],
    "description": "なんとわたくし特攻のお嬢様専用ホラゲーを作ってくれる⁉ 🎮恐応研式 恐怖診断 Hinan Games様 https://store.steampowered.com/app/5349710/%E6%81%90%E5%BF%9C%E7%A0%94%E5%BC%8F_%E6%81%9…"
   },
@@ -5522,7 +5522,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 285547,
+   "views": 285595,
    "games": [
     "ポケットモンスター"
    ],
@@ -5540,7 +5540,7 @@
    "startTime": "2026-12-23T11:59:08Z",
    "endTime": "2026-12-23T13:03:21Z",
    "viewers": null,
-   "views": 244895,
+   "views": 244901,
    "games": [],
    "description": "提供：AMNIBUS ■葛葉、叶 コラボZIPPO、コラボインセンススティックのご購入はこちら https://pr.armabianca.com/nijisanji-zippo-chronoir/ ■受注期間 2026年12月23日(水)〜2027年1月22日(金) ECサイト…"
   },
@@ -5556,7 +5556,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 524148,
+   "views": 524217,
    "games": [],
    "description": "【Twitter】 ◆スタンミ：https://twitter.com/sutanmiJPN 【Instagram】 ◆スガワラユウヤ：https://www.instagram.com/sutanmi0423/ ＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ 【ライブ…"
   },
@@ -5572,7 +5572,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 14185,
+   "views": 14183,
    "games": [
     "ポケットモンスター"
    ],
@@ -5590,7 +5590,7 @@
    "startTime": "2026-12-23T12:00:10Z",
    "endTime": "2026-12-23T13:05:11Z",
    "viewers": null,
-   "views": 233122,
+   "views": 233194,
    "games": [],
    "description": "前回はこちら！ https://youtu.be/DTAwAaSOPuY 【Escape the Backrooms】の再生リスト https://www.youtube.com/playlist?list=PLZUNlqfF-hJg ★最新投稿情報はX（旧Twitter）で！《…"
   },
@@ -5606,7 +5606,7 @@
    "startTime": "2026-12-23T10:00:13Z",
    "endTime": "2026-12-23T11:02:54Z",
    "viewers": null,
-   "views": 194917,
+   "views": 194921,
    "games": [],
    "description": "▼誰でも遊べる！Google Play 大感謝祭 2026 のプレイはこちら https://diamondvalley.withgoogle.com/intl/ALL_jp/?utm_source=youtube&utm_medium=paid-video&utm_campai…"
   },
@@ -5674,7 +5674,7 @@
    "startTime": "2026-12-23T09:15:08Z",
    "endTime": "2026-12-23T10:04:26Z",
    "viewers": null,
-   "views": 798349,
+   "views": 798619,
    "games": [
     "Minecraft"
    ],
@@ -5692,7 +5692,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 465933,
+   "views": 466071,
    "games": [],
    "description": "メリークリスマス！いいゲームすぎた。 「Fear Not: Christmas Night」というゲームです。 単発ホラーゲームの再生リスト►https://www.youtube.com/playlist?list=PLUydy08ACitGe8xc1JgUAKomRqx6Na…"
   },
@@ -5708,7 +5708,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 991509,
+   "views": 991645,
    "games": [
     "Apex Legends"
    ],
@@ -5726,7 +5726,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 174769,
+   "views": 174792,
    "games": [
     "スーパーマリオ"
    ],
@@ -5744,7 +5744,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 175537,
+   "views": 175567,
    "games": [
     "Minecraft"
    ],
@@ -5762,7 +5762,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 16787,
+   "views": 16765,
    "games": [],
    "description": "Twitch：https://www.twitch.tv/hyoujun6238 X：https://x.com/FIELD_HIROTAKA タイムスタンプ 0:00：忘年愚痴会 視聴者編 #標準"
   },
@@ -5794,7 +5794,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 27374,
+   "views": 27384,
    "games": [],
    "description": "提供：LiberNovo ━━━━━━━━━━━━━ 今年のご褒美に、最高の座り心地を。 LiberNovoの年末年始セール開催中 ━━━━━━━━━━━━━ ■ 年末年始特別セール開催中🎁 2026年12月16日（水）11:00〜1月6日（木）23:59まで、最大37%OFF。…"
   },
@@ -5810,7 +5810,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 795448,
+   "views": 795580,
    "games": [],
    "description": "フライング2027 聞いてくれてる人：牛沢 ガッチマン キヨ レトルト 【X (twitter)】http://twitter.com/ushizawa 【単発・短編動画再生リスト】https://www.youtube.com/playlist?list=PLyqi9vd697…"
   },
@@ -5844,7 +5844,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 47564,
+   "views": 47568,
    "games": [
     "Dead by Daylight"
    ],
@@ -5898,7 +5898,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 288914,
+   "views": 289018,
    "games": [],
    "description": "隠れた傑作ホラーゲームです。 『プレイする怖い話2』実況まとめ 1⇒https://youtu.be/5HtcwgLJRic?si=Fh3DHLckLMZzhYiB チャンネル登録よろしくどうぞ！⇒http://goo.gl/OZrD3u 【コメント＆高評価頂けると嬉しいです】 …"
   },
@@ -5914,7 +5914,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 134923,
+   "views": 134932,
    "games": [
     "Apex Legends",
     "Grand Theft Auto"
@@ -5969,7 +5969,7 @@
    "startTime": "2026-12-22T15:47:04Z",
    "endTime": "2026-12-22T18:32:09Z",
    "viewers": null,
-   "views": 188944,
+   "views": 188926,
    "games": [
     "Minecraft"
    ],
@@ -5987,7 +5987,7 @@
    "startTime": "2026-12-22T09:44:44Z",
    "endTime": "2026-12-22T16:22:34Z",
    "viewers": null,
-   "views": 721302,
+   "views": 721404,
    "games": [
     "Grand Theft Auto"
    ],
@@ -6021,7 +6021,7 @@
    "startTime": "2026-12-22T14:27:54Z",
    "endTime": "2026-12-22T16:00:49Z",
    "viewers": null,
-   "views": 26143,
+   "views": 26141,
    "games": [],
    "description": ""
   },
@@ -6071,7 +6071,7 @@
    "startTime": "2026-12-22T12:18:33Z",
    "endTime": "2026-12-22T15:20:28Z",
    "viewers": null,
-   "views": 83526,
+   "views": 83521,
    "games": [
     "VALORANT"
    ],
@@ -6089,7 +6089,7 @@
    "startTime": "2026-12-22T12:22:41Z",
    "endTime": "2026-12-22T15:13:14Z",
    "viewers": null,
-   "views": 218204,
+   "views": 218203,
    "games": [
     "Apex Legends"
    ],
@@ -6107,7 +6107,7 @@
    "startTime": "2026-12-22T12:01:09Z",
    "endTime": "2026-12-22T14:13:34Z",
    "viewers": null,
-   "views": 309558,
+   "views": 309603,
    "games": [],
    "description": "『Night Portable（ナイトポータブル）』は、2000年代の中古ゲームショップを舞台に、 レトロ携帯ゲームと3D夜勤サバイバル、過去をたどる回想ADVが交錯するホラーゲームです。 怪しい高額夜勤バイトに参加したあなたは、数日間、午前0時から6時まで店内で一人きりの勤務を…"
   },
@@ -6123,7 +6123,7 @@
    "startTime": "2026-12-22T12:00:38Z",
    "endTime": "2026-12-22T14:27:27Z",
    "viewers": null,
-   "views": 86661,
+   "views": 86668,
    "games": [],
    "description": "週末は夜に食事か飲み会して、そのあと中岡の家に集まって朝までやってた。 そんな懐古にあふれた放送回です。 プレイヤー : 坂本、中岡 ～配信の注意～ 暴言や配信内容に無関係なコメント、過度のネタバレ、および他配信者に迷惑がかかるコメントはご遠慮ください。 ▼幕末志士Twitter…"
   },
@@ -6207,7 +6207,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 137590,
+   "views": 137596,
    "games": [],
    "description": "壁の向こうには 海があって 海の向こうには 自由がある ずっとそう信じていた 以下のゲームをプレイしました https://store.steampowered.com/app/5455960/Round_and_Round_Inc/?l=japanese ★チャンネル登録→ht…"
   },
@@ -6223,7 +6223,7 @@
    "startTime": "2026-12-22T10:01:28Z",
    "endTime": "2026-12-22T12:40:25Z",
    "viewers": null,
-   "views": 449207,
+   "views": 449283,
    "games": [],
    "description": "今日いくぞ！！！！！！！！！！！！！！！！！！！！！！！！！！！！！ サムネイラスト：アカババァさん ⋈ －－－－－－－－－－－－－－－－－－－－－⋈ 🥕Twitter🥕 https://twitter.com/usadapekora ハッシュタグ #ぺこらいぶ でツイート🎶 配…"
   },
@@ -6239,7 +6239,7 @@
    "startTime": "2026-12-22T10:01:44Z",
    "endTime": "2026-12-22T12:32:37Z",
    "viewers": null,
-   "views": 137540,
+   "views": 137567,
    "games": [],
    "description": "提供：株式会社バンダイナムコエンターテインメント 『CODE VEIN II』発売中 対応機種：PlayStation5/STEAM/XBOX Series X|S CERO：D 日本語公式サイト：https://code-vein.com/cv2/ STEAM(R)：https…"
   },
@@ -6255,7 +6255,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 11419,
+   "views": 11421,
    "games": [
     "ポケットモンスター"
    ],
@@ -6273,7 +6273,7 @@
    "startTime": "2026-12-22T10:15:09Z",
    "endTime": "2026-12-22T11:30:07Z",
    "viewers": null,
-   "views": 211880,
+   "views": 211914,
    "games": [
     "Minecraft"
    ],
@@ -6291,7 +6291,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 297866,
+   "views": 297907,
    "games": [
     "ポケットモンスター"
    ],
@@ -6309,7 +6309,7 @@
    "startTime": "2026-12-22T11:00:08Z",
    "endTime": "2026-12-22T11:05:26Z",
    "viewers": null,
-   "views": 1023647,
+   "views": 1024127,
    "games": [],
    "description": "Welcome to the dirty night Original：https://www.youtube.com/watch?v=Gbz2C2gQREI Vocal : 剣持刀也 Inst：鶴丸雄太様 MIX：さんかくずわり様 Illust：𝗣𝗢𝗥𝗢様 Movie：MIZU…"
   },
@@ -6325,7 +6325,7 @@
    "startTime": "2026-12-22T11:00:07Z",
    "endTime": "2026-12-22T12:13:16Z",
    "viewers": null,
-   "views": 159849,
+   "views": 159864,
    "games": [],
    "description": "※動画内に一部映像の乱れがあったためカットしました ★最新投稿情報はX（旧Twitter）で！《@Otojya》https://twitter.com/otojya ▼2BRO.関連チャンネルリスト 【兄者弟者チャンネルTOP】 https://www.youtube.com/u…"
   },
@@ -6341,7 +6341,7 @@
    "startTime": null,
    "endTime": null,
    "viewers": null,
-   "views": 10632,
+   "views": 10610,
    "games": [
     "ポケットモンスター"
    ],
@@ -6359,7 +6359,7 @@
    "startTime": "2026-12-22T09:15:06Z",
    "endTime": "2026-12-22T10:16:07Z",
    "viewers": null,
-   "views": 663438,
+   "views": 663582,
    "games": [
     "Minecraft"
    ],
